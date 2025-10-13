@@ -103,10 +103,6 @@ export default function Planner() {
         setPlannedCodes((prev) => [...prev, code]);
     }
 
-    function removePlanned(code: string) {
-        setPlannedCodes((prev) => prev.filter((x) => x !== code));
-    }
-
     const plannedCourses = useMemo(() => {
         const byCode = new Map(
             courses.map((c) => [normalizeCode(String(c.course_code)), c])
