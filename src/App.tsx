@@ -1,5 +1,14 @@
-import './App.css'
+import CourseDisplay from "./CourseDisplay";
+import InputHandler from "./InputHandler";
+
 
 export default function App() {
-  return <h1 className="text-2xl font-bold">Hello React + TS</h1>;
+  return (
+    <>
+      <InputHandler />
+      <div className="max-w-xl mx-auto p-6">
+        <CourseDisplay />
+      </div>
+    </>
+  )
 }
