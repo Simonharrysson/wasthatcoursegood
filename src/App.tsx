@@ -1,14 +1,18 @@
-import CourseDisplay from "./CourseDisplay";
-import InputHandler from "./InputHandler";
+import { Route, Routes } from "react-router-dom";
+import PlanningTool from "./PlanningTool";
+import Home from "./Home";
+import Layout from "./Layout";
 
 
 export default function App() {
   return (
     <>
-      <div className="max-w-xl mx-auto p-6">
-        <InputHandler />
-        <CourseDisplay />
-      </div>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="plan" element={<PlanningTool />} />
+        </Route>
+      </Routes>
     </>
   )
 }
