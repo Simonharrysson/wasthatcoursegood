@@ -207,18 +207,24 @@ export default function PlanningTool() {
                                 <StickyHeaderToggle checked={stickyHeader} onChange={setStickyHeader} />
                             </div>
 
-                            <div className="mt-3 grid grid-cols-1 gap-4 lg:grid-cols-[2fr,1fr] lg:items-start">
-                                <RequirementsPanel
-                                    summaries={requirementSummaries}
-                                    loading={requirementsLoading}
-                                    error={requirementsError}
-                                />
-                                <PlannedCoursesPanel
-                                    courses={plannedCourses}
-                                    onRemove={(code) =>
-                                        setPlannedCodes((prev) => prev.filter((existing) => existing !== code))
-                                    }
-                                />
+                            <div className="mt-3 flex flex-col sm:flex-row gap-4 ">
+                                <div className="flex-1">
+
+                                    <RequirementsPanel
+                                        summaries={requirementSummaries}
+                                        loading={requirementsLoading}
+                                        error={requirementsError}
+                                    />
+                                </div>
+                                <div className="flex-1">
+
+                                    <PlannedCoursesPanel
+                                        courses={plannedCourses}
+                                        onRemove={(code) =>
+                                            setPlannedCodes((prev) => prev.filter((existing) => existing !== code))
+                                        }
+                                    />
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -259,8 +265,8 @@ export default function PlanningTool() {
                                                         ? "border-blue-600 bg-blue-50"
                                                         : "border-slate-200 bg-white",
                                                 ].join(" ")}
-                                                >
-                                                    <div className="flex items-baseline justify-between">
+                                            >
+                                                <div className="flex items-baseline justify-between">
                                                     <span className="font-mono text-sm text-slate-500">{displayCode}</span>
                                                     <span className="text-xs text-slate-400 group-hover:text-slate-500">
                                                         {selected ? "Tillagd" : "Klicka för att lägga till"}

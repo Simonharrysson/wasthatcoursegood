@@ -30,6 +30,9 @@ export type ProgramCourse = {
     englishName: string | null;
     credits: number | null;
     level: string | null;
+    term: string | null;
+    period: string | null;
+    ecv: string | null;
     notes: string | null;
 };
 

@@ -21,6 +21,7 @@ export function PlannedCoursesPanel({ courses, onRemove }: PlannedCoursesPanelPr
                             const code = course.courseCode;
                             const displayCode = course.courseCodeRaw || course.courseCode;
                             const title = course.englishName ?? course.swedishName ?? "Okänd titel";
+                            const termInfo = [course.term, course.period].filter(Boolean).join(" • ");
                             return (
                                 <li key={`${code}-${index}`} className="flex items-center gap-2">
                                     <span className="inline-flex min-w-8 shrink-0 items-center justify-center rounded bg-slate-100 px-2 py-2 text-xs text-slate-600">
@@ -29,6 +30,9 @@ export function PlannedCoursesPanel({ courses, onRemove }: PlannedCoursesPanelPr
                                     <span className="font-mono">{displayCode}</span>
                                     <span className="text-slate-500">–</span>
                                     <span className="truncate">{title}</span>
+                                    {termInfo ? (
+                                        <span className="ml-2 text-[11px] text-slate-500">{termInfo}</span>
+                                    ) : null}
                                     <button
                                         className="ml-auto text-xs text-red-600 hover:underline"
                                         onClick={() => onRemove(code)}

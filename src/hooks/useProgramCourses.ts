@@ -22,8 +22,12 @@ export function useProgramCourses(programCode: string) {
             setState((prev) => ({ ...prev, loading: true }));
             const { data, error } = await supabase
                 .from("program_master_courses")
-                .select("id, program_code, course_code, swedish_name, english_name, credits, level, notes")
+                .select(
+                    "id, program_code, course_code, swedish_name, english_name, credits, level, term, period, ecv, notes"
+                )
                 .eq("program_code", programCode)
+                .order("term", { ascending: true })
+                .order("period", { ascending: true })
                 .order("course_code", { ascending: true });
 
             if (!alive) return;
@@ -42,6 +46,9 @@ export function useProgramCourses(programCode: string) {
                         englishName: row.english_name ?? null,
                         credits: row.credits ?? null,
                         level: row.level ?? null,
+                        term: row.term ?? null,
+                        period: row.period ?? null,
+                        ecv: row.ecv ?? null,
                         notes: row.notes ?? null,
                     };
                 });
