@@ -1,8 +1,7 @@
-import type { Course } from "../types";
-import { normalizeCode } from "../utils";
+import type { ProgramCourse } from "../types";
 
 type PlannedCoursesPanelProps = {
-    courses: Course[];
+    courses: ProgramCourse[];
     onRemove: (code: string) => void;
 };
 
@@ -19,15 +18,17 @@ export function PlannedCoursesPanel({ courses, onRemove }: PlannedCoursesPanelPr
                 <div className="mt-2 max-h-40 overflow-y-auto rounded-md border border-slate-200 bg-white p-3">
                     <ol className="space-y-1 text-sm">
                         {courses.map((course, index) => {
-                            const code = normalizeCode(String(course.course_code));
+                            const code = course.courseCode;
+                            const displayCode = course.courseCodeRaw || course.courseCode;
+                            const title = course.englishName ?? course.swedishName ?? "Okänd titel";
                             return (
                                 <li key={`${code}-${index}`} className="flex items-center gap-2">
                                     <span className="inline-flex min-w-8 shrink-0 items-center justify-center rounded bg-slate-100 px-2 py-2 text-xs text-slate-600">
                                         {index + 1}
                                     </span>
-                                    <span className="font-mono">{code}</span>
+                                    <span className="font-mono">{displayCode}</span>
                                     <span className="text-slate-500">–</span>
-                                    <span className="truncate">{course.title ?? "Okänd titel"}</span>
+                                    <span className="truncate">{title}</span>
                                     <button
                                         className="ml-auto text-xs text-red-600 hover:underline"
                                         onClick={() => onRemove(code)}

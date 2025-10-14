@@ -1,5 +1,5 @@
 import type {
-    Course,
+    ProgramCourse,
     ProgramOption,
     ProgramProfileRow,
     RequirementProfile,
@@ -18,10 +18,17 @@ export function toNumber(value: number | string | null | undefined) {
     return Number.isFinite(parsed) ? parsed : 0;
 }
 
-export function isAdvancedCourse(course: Course) {
-    const level = (course.level ?? "").toUpperCase();
+export function isAdvancedLevel(level: string | null | undefined) {
     if (!level) return false;
-    return /^A/.test(level) || level.includes("ADV");
+    const upper = level.toUpperCase();
+    return /^A/.test(upper) || upper.includes("ADV");
+}
+
+export function isAdvancedCourse(course: ProgramCourse) {
+    const level = course.level ?? "";
+    if (!level) return false;
+    const upper = level.toUpperCase();
+    return /^A/.test(upper) || upper.includes("ADV");
 }
 
 export function getProgramLabel(code: string | null | undefined) {
@@ -65,7 +72,10 @@ export function mapProfileRowToRequirement(row: ProgramProfileRow): RequirementP
     };
 }
 
-export function summarizeRequirements(requirements: RequirementProfile[], plannedCourses: Course[]): RequirementSummary[] {
+export function summarizeRequirements(
+    requirements: RequirementProfile[],
+    plannedCourses: ProgramCourse[]
+): RequirementSummary[] {
     if (requirements.length === 0) return [];
 
     const completedProfileHp = plannedCourses.reduce((sum, course) => sum + toNumber(course.credits), 0);
@@ -73,7 +83,7 @@ export function summarizeRequirements(requirements: RequirementProfile[], planne
         (sum, course) => sum + (isAdvancedCourse(course) ? toNumber(course.credits) : 0),
         0
     );
-    const plannedCodeSet = new Set(plannedCourses.map((course) => normalizeCode(String(course.course_code ?? ""))));
+    const plannedCodeSet = new Set(plannedCourses.map((course) => course.courseCode));
 
     return requirements.map((profile) => {
         const requiredCodes = profile.reqCodes?.map((code) => normalizeCode(code)) ?? [];

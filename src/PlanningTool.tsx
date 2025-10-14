@@ -1,31 +1,23 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
-import { useMasterCourses } from "./hooks/useMasterCourses";
 import { useProgramMasterProfiles } from "./hooks/useProgramMasterProfiles";
+import { useProgramCourses } from "./hooks/useProgramCourses";
 import PlannedCoursesPanel from "./planner/components/PlannedCoursesPanel";
 import ProfileSelector from "./planner/components/ProfileSelector";
 import ProgramSelector from "./planner/components/ProgramSelector";
 import RequirementsPanel from "./planner/components/RequirementsPanel";
 import StickyHeaderToggle from "./planner/components/StickyHeaderToggle";
-import type { Course, RequirementProfile } from "./planner/types";
+import type { ProgramCourse, RequirementProfile } from "./planner/types";
 import { LOCAL_STORAGE_KEYS } from "./planner/types";
 import {
     buildProfileOptions,
     buildProgramOptions,
     getProgramLabel,
     mapProfileRowToRequirement,
-    normalizeCode,
     summarizeRequirements,
 } from "./planner/utils";
 
 export default function PlanningTool() {
-    const { items: courses, loading: coursesLoading, error: coursesError } = useMasterCourses();
-    const {
-        items: masterProfiles,
-        loading: masterProfilesLoading,
-        error: masterProfilesError,
-    } = useProgramMasterProfiles();
-
     const [programCode, setProgramCode] = useState<string>(() => {
         try {
             return localStorage.getItem(LOCAL_STORAGE_KEYS.programCode) ?? "";
@@ -59,6 +51,19 @@ export default function PlanningTool() {
         }
     });
 
+    const previousProgramRef = useRef<string | null>(null);
+
+    const {
+        items: masterProfiles,
+        loading: masterProfilesLoading,
+        error: masterProfilesError,
+    } = useProgramMasterProfiles();
+    const {
+        items: courses,
+        loading: coursesLoading,
+        error: coursesError,
+    } = useProgramCourses(programCode);
+
     useEffect(() => {
         localStorage.setItem(LOCAL_STORAGE_KEYS.programCode, programCode);
     }, [programCode]);
@@ -74,6 +79,14 @@ export default function PlanningTool() {
     useEffect(() => {
         localStorage.setItem(LOCAL_STORAGE_KEYS.plannedCodes, JSON.stringify(plannedCodes));
     }, [plannedCodes]);
+
+    useEffect(() => {
+        const previous = previousProgramRef.current;
+        if (previous && previous !== programCode) {
+            setPlannedCodes([]);
+        }
+        previousProgramRef.current = programCode;
+    }, [programCode]);
 
     const programOptions = useMemo(() => buildProgramOptions(masterProfiles), [masterProfiles]);
 
@@ -122,10 +135,8 @@ export default function PlanningTool() {
     );
 
     const plannedCourses = useMemo(() => {
-        const byCode = new Map<string, Course>(
-            courses.map((course) => [normalizeCode(String(course.course_code)), course])
-        );
-        return plannedCodes.map((code) => byCode.get(code)).filter(Boolean) as Course[];
+        const byCode = new Map<string, ProgramCourse>(courses.map((course) => [course.courseCode, course]));
+        return plannedCodes.map((code) => byCode.get(code)).filter(Boolean) as ProgramCourse[];
     }, [courses, plannedCodes]);
 
     const requirementSummaries = useMemo(
@@ -145,8 +156,8 @@ export default function PlanningTool() {
         .join(" ")
         .trim();
 
-    function togglePlannedCourse(course: Course) {
-        const code = normalizeCode(String(course.course_code));
+    function togglePlannedCourse(course: ProgramCourse) {
+        const code = course.courseCode;
         setPlannedCodes((prev) =>
             prev.includes(code) ? prev.filter((existing) => existing !== code) : [...prev, code]
         );
@@ -196,23 +207,18 @@ export default function PlanningTool() {
                                 <StickyHeaderToggle checked={stickyHeader} onChange={setStickyHeader} />
                             </div>
 
-                            <div className="mt-3 flex flex-row gap-4">
-                                <div className="flex-1">
-                                    <RequirementsPanel
-                                        summaries={requirementSummaries}
-                                        loading={requirementsLoading}
-                                        error={requirementsError}
-                                    />
-                                </div>
-                                <div className="flex-1">
-
-                                    <PlannedCoursesPanel
-                                        courses={plannedCourses}
-                                        onRemove={(code) =>
-                                            setPlannedCodes((prev) => prev.filter((existing) => existing !== code))
-                                        }
-                                    />
-                                </div>
+                            <div className="mt-3 grid grid-cols-1 gap-4 lg:grid-cols-[2fr,1fr] lg:items-start">
+                                <RequirementsPanel
+                                    summaries={requirementSummaries}
+                                    loading={requirementsLoading}
+                                    error={requirementsError}
+                                />
+                                <PlannedCoursesPanel
+                                    courses={plannedCourses}
+                                    onRemove={(code) =>
+                                        setPlannedCodes((prev) => prev.filter((existing) => existing !== code))
+                                    }
+                                />
                             </div>
                         </div>
                     </div>
@@ -239,7 +245,9 @@ export default function PlanningTool() {
                             ) : (
                                 <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
                                     {courses.map((course) => {
-                                        const code = normalizeCode(String(course.course_code));
+                                        const code = course.courseCode;
+                                        const displayCode = course.courseCodeRaw || course.courseCode;
+                                        const title = course.englishName ?? course.swedishName ?? "Okänd titel";
                                         const selected = plannedCodes.includes(code);
                                         return (
                                             <button
@@ -251,21 +259,22 @@ export default function PlanningTool() {
                                                         ? "border-blue-600 bg-blue-50"
                                                         : "border-slate-200 bg-white",
                                                 ].join(" ")}
-                                            >
-                                                <div className="flex items-baseline justify-between">
-                                                    <span className="font-mono text-sm text-slate-500">{code}</span>
+                                                >
+                                                    <div className="flex items-baseline justify-between">
+                                                    <span className="font-mono text-sm text-slate-500">{displayCode}</span>
                                                     <span className="text-xs text-slate-400 group-hover:text-slate-500">
                                                         {selected ? "Tillagd" : "Klicka för att lägga till"}
                                                     </span>
                                                 </div>
                                                 <h4 className="mt-1 font-semibold">
-                                                    {course.title ?? "Okänd titel"}
+                                                    {title}
                                                 </h4>
                                                 <div className="mt-2 text-[11px] text-slate-500">
                                                     <span className="mr-2">Hp: {course.credits ?? "?"}</span>
                                                     <span className="mr-2">
                                                         Avancerad: {course.level ? course.level.toUpperCase() : "?"}
                                                     </span>
+                                                    {course.notes ? <span>{course.notes}</span> : null}
                                                 </div>
                                             </button>
                                         );

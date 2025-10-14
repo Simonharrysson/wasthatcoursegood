@@ -21,6 +21,18 @@ export type ProgramProfileRow = {
     notes: string | null;
 };
 
+export type ProgramCourse = {
+    id: string;
+    programCode: string;
+    courseCode: string;
+    courseCodeRaw: string;
+    swedishName: string | null;
+    englishName: string | null;
+    credits: number | null;
+    level: string | null;
+    notes: string | null;
+};
+
 export type RequirementProfile = {
     id: string;
     profileLabel: string;
