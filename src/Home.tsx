@@ -27,9 +27,10 @@ const Home = () => {
                 </div>
             </header>
 
-            <div className="flex gap-3 flex-col sm:flex-row sm:justify-center flex-wrap m-8">
+            <div className="flex gap-8 flex-col justify-center sm:flex-row sm:justify-center flex-wrap p-12">
 
                 <InputHandler />
+
                 <CourseDisplay />
             </div>
         </div >

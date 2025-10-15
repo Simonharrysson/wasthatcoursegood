@@ -61,10 +61,9 @@ export default function InputHandler() {
 
     return (
         <div className="">
-            {/* Hero */}
 
             {/* Content */}
-            <main className="container mx-auto w-2xl pb-10">
+            <main className="container w-xl mb-10">
                 <h1 className="text-2xl mb-2 font-bold">Ange recension</h1>
                 <div className="rounded-xl mx-auto border border-slate-200 bg-white shadow-sm">
 
