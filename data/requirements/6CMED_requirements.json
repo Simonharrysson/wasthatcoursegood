@@ -1,0 +1,266 @@
+{
+  "program_code": "6CMED",
+  "source_url": "https://studieinfo.liu.se/program/6cmed",
+  "scraped_at": "2025-10-15T21:10:20.118130+00:00",
+  "summary": {
+    "req_profile_hp": null,
+    "req_advanced_hp": 90,
+    "req_courses": [
+      "TKMJ24",
+      "TKMJ15",
+      "TGTU94",
+      "TGTU84",
+      "TFYA85",
+      "TRTE21",
+      "TEAE01",
+      "TEIO94",
+      "TBMI32",
+      "TEIO95"
+    ],
+    "notes": [
+      "För att uppfylla krav för civilingenjörsexamen i medicinsk teknik 300 hp, ska studenten med godkänt resultat, ha fullgjort:",
+      "samtliga obligatoriska kurser på programmet",
+      "en masterprofil med tillhörande obligatoriska och valbara kurser",
+      "valbara kurser i programplanen så att kravet på 300 hp uppnås",
+      "minst 90 hp på avancerad nivå, inklusive examensarbete (30 hp) varav 60 hp (kurser + examensarbete) inom huvudområdet",
+      "ett examensarbete omfattande 30 hp på avancerad nivå eller motsvarande examinerat vid Tekniska högskolan vid Linköpings universitet",
+      "minst 45 hp sammantaget från kurser på grundläggande nivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet.",
+      "Särskilda kurskrav",
+      "För att uppfylla målen under rubriken (se ovan):",
+      "Samhälleliga villkor inklusive ekonomiskt, socialt och ekologiskt hållbar utveckling (MTS)",
+      "TKMJ24 Miljöteknik",
+      "TKMJ15 Miljömanagement",
+      "TGTU94 Teknik och etik",
+      "TGTU84 Mångfald och genus inom teknikutveckling",
+      "TFYA85 Alternativa energikällor och deras tillämpningar",
+      "TRTE21 E-hälsa: från idé till genomslag",
+      "ska minst 6 hp läsas med godkänt resultat bland kurserna",
+      "Företags- och affärsmässiga villkor",
+      "TEAE01 Industriell ekonomi",
+      "TEIO94 Entreprenörskap och idéutveckling",
+      "TBMI32 E-hälsa: från idé till genomslag",
+      "TEIO94 och TEIO95 eller TBMI32 får ej samtidigt räknas med i examen.",
+      "Att kommunicera på främmande språk",
+      "Godkänt examensarbete skrivet på engelska",
+      "Godkänt resultat på kurs i engelska (eller annat främmande språk) om minst 6hp",
+      "Utlandsstudier knutna till utbildningen under minst ett halvt år i icke-skandinaviskt land. Minst 30 hp ska ha tillgodoräknats inom MED-programmet.",
+      "ska något av följande krav vara uppfyllt",
+      "Maximalt kan 18hp av kurser utanför programplanen, inom språk, ekonomi, ledarskap eller annat område relevant för utbildningen, räknas med i examen."
+    ]
+  },
+  "profiles_overview": [
+    "Inom utbildningsprogrammet för medicinsk teknik (MED) erbjuds följande masterprofiler:",
+    "Huvudområde elektroteknik:",
+    "Huvudområde medicinsk teknik:",
+    "Huvudområde teknisk fysik:",
+    "Kurskrav för dessa masterprofiler (för antagna 2014 och tidigare, se Studiehandboken för respektive år):",
+    "Profilens obligatoriska kurser framgår av programplanen. Profilens valbara kurser framgår av programplanen och av dessa ska minst 6 hp väljas. De obligatoriska kurserna inom profilen medför att kravet på 30 hp på avancerad nivå inom huvudområdet elektroteknik är uppfyllt. Med aktiva val av valbara kurser kan även 30 hp på avancerad nivå inom huvudområdet medicinsk teknik uppnås.",
+    "Profilens obligatoriska kurser framgår av programplanen. Profilens valbara kurser framgår av programplanen och av dessa ska minst 6 hp väljas. De obligatoriska kurserna inom profilen medför att kravet på 30 hp på avancerad nivå inom huvudområdet medicinsk teknik är uppfyllt.",
+    "Profilens obligatoriska kurser framgår av programplanen. Profilens valbara kurser framgår av programplanen och av dessa ska minst 6 hp väljas. Bland de obligatoriska kurserna ska en av kurserna TDDD38 Avancerad programmering i C++, TDDD97 Webbprogrammering eller TDDC73 Interaktionsprogrammering väljas. De obligatoriska kurserna inom profilen medför att kravet på 30 hp på avancerad nivå inom huvudområdet medicinsk teknik är uppfyllt.",
+    "Profilens obligatoriska kurser framgår av programplanen. Bland de obligatoriska kurserna ska en av kurserna TBMT14 Projektkurs i medicinsk teknik, CDIO eller TFYA99 Projektkurs i teknisk fysik, CDIO ingå. De obligatoriska kurserna inom profilen medför att kravet på 30 hp på avancerad nivå inom huvudområdet teknisk fysik är uppfyllt. Med aktiva val av valbara kurser kan även 30 hp på avancerad nivå inom huvudområdet medicinsk teknik uppnås.",
+    "Individuell profil",
+    "Det finns möjlighet att läsa kurser efter en individuell masterprofil. Individuell masterprofil upprättas i samråd med studievägledningen och beslut fattas av programnämnd efter ansökan. Ansökan om att få följa individuell masterprofil ska vara väl motiverad. Individuell masterprofil i samband med utlandsstudier upprättas i samråd med utbildningsledaren."
+  ],
+  "profiles": [
+    {
+      "profile_name": "En masterprofil består av obligatoriska och valbara kurser. Möjliga huvudområden är elektroteknik, medicinsk teknik eller teknisk fysik.",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Masterprofilerna påbörjas termin 7.",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Undantagsvis kan någon enstaka kurs efter beslut av programnämnden få bytas ut, se särskilda regler för masterprofilerna.",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Examensbeviset anger namnet på masterprofilen som inriktning.",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Medicinsk bildanalys och visualisering /Biomedical Image Analysis and Visualization/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Medicintekniska modeller /Models in Biomedical Engineering/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "E-hälsa /eHealth/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Medicintekniska material /Biomedical Engineering Materials/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Medicinsk bildanalys och visualisering",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Medicintekniska modeller",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "E-hälsa",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Medicintekniska material",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    }
+  ],
+  "sections": [
+    {
+      "title": "Examenskrav",
+      "nodes": [
+        {
+          "type": "paragraph",
+          "text": "För att uppfylla krav för civilingenjörsexamen i medicinsk teknik 300 hp, ska studenten med godkänt resultat, ha fullgjort:"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "samtliga obligatoriska kurser på programmet"
+            },
+            {
+              "text": "en masterprofil med tillhörande obligatoriska och valbara kurser"
+            },
+            {
+              "text": "valbara kurser i programplanen så att kravet på 300 hp uppnås"
+            },
+            {
+              "text": "minst 90 hp på avancerad nivå, inklusive examensarbete (30 hp) varav 60 hp (kurser + examensarbete) inom huvudområdet"
+            },
+            {
+              "text": "ett examensarbete omfattande 30 hp på avancerad nivå eller motsvarande examinerat vid Tekniska högskolan vid Linköpings universitet"
+            },
+            {
+              "text": "minst 45 hp sammantaget från kurser på grundläggande nivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Särskilda kurskrav"
+        },
+        {
+          "type": "paragraph",
+          "text": "För att uppfylla målen under rubriken (se ovan):"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "Samhälleliga villkor inklusive ekonomiskt, socialt och ekologiskt hållbar utveckling (MTS)",
+              "subitems": [
+                {
+                  "text": "TKMJ24 Miljöteknik"
+                },
+                {
+                  "text": "TKMJ15 Miljömanagement"
+                },
+                {
+                  "text": "TGTU94 Teknik och etik"
+                },
+                {
+                  "text": "TGTU84 Mångfald och genus inom teknikutveckling"
+                },
+                {
+                  "text": "TFYA85 Alternativa energikällor och deras tillämpningar"
+                },
+                {
+                  "text": "TRTE21 E-hälsa: från idé till genomslag"
+                },
+                {
+                  "text": "ska minst 6 hp läsas med godkänt resultat bland kurserna"
+                }
+              ]
+            },
+            {
+              "text": "Företags- och affärsmässiga villkor",
+              "subitems": [
+                {
+                  "text": "TEAE01 Industriell ekonomi"
+                },
+                {
+                  "text": "TEIO94 Entreprenörskap och idéutveckling"
+                },
+                {
+                  "text": "TBMI32 E-hälsa: från idé till genomslag",
+                  "subitems": [
+                    {
+                      "text": "TEIO94 och TEIO95 eller TBMI32 får ej samtidigt räknas med i examen."
+                    }
+                  ]
+                },
+                {
+                  "text": "ska minst 6 hp läsas med godkänt resultat bland kurserna"
+                }
+              ]
+            },
+            {
+              "text": "Att kommunicera på främmande språk",
+              "subitems": [
+                {
+                  "text": "Godkänt examensarbete skrivet på engelska"
+                },
+                {
+                  "text": "Godkänt resultat på kurs i engelska (eller annat främmande språk) om minst 6hp"
+                },
+                {
+                  "text": "Utlandsstudier knutna till utbildningen under minst ett halvt år i icke-skandinaviskt land. Minst 30 hp ska ha tillgodoräknats inom MED-programmet."
+                },
+                {
+                  "text": "ska något av följande krav vara uppfyllt"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Maximalt kan 18hp av kurser utanför programplanen, inom språk, ekonomi, ledarskap eller annat område relevant för utbildningen, räknas med i examen."
+        }
+      ]
+    }
+  ]
+}

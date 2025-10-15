@@ -1,0 +1,230 @@
+{
+  "program_code": "6CTMA",
+  "source_url": "https://studieinfo.liu.se/program/6ctma",
+  "scraped_at": "2025-10-15T21:10:23.802186+00:00",
+  "summary": {
+    "req_profile_hp": null,
+    "req_advanced_hp": 90,
+    "req_courses": [
+      "TEAE01",
+      "TEIO94"
+    ],
+    "notes": [
+      "För att uppfylla krav för civilingenjörsexamen i teknisk matematik 300 hp, ska studenten med godkänt resultat, ha fullgjort:",
+      "samtliga obligatoriska kurser på programmet",
+      "en masterprofil med tillhörande obligatoriska och valbara kurser omfattning enligt rubriken profiler, se ovan",
+      "en inriktning med tillhörande obligatoriska och valbara kurser omfattning enligt rubriken profiler, se ovan",
+      "valbara kurser i programplanen så att kravet på 300 hp uppnås",
+      "minst 90 hp på avancerad nivå, inklusive examensarbete (30 hp) varav 60 hp (kurser + examensarbete) inom huvudområdet",
+      "examensarbete omfattande 30 hp på avancerad nivå eller motsvarande examinerat vid Tekniska högskolan vid Linköpings universitet",
+      "minst 45 hp sammantaget från kurser på grundläggande nivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet.",
+      "Särskilda kurskrav",
+      "För att uppfylla några av målen med utbildningen finns särskilda kurskrav (övriga mål uppfylls genom de obligatoriska kurserna)",
+      "Företags- och affärsmässiga villkor skall minst 6 hp vara godkända av följande kurser",
+      "TEAE01 Industriell ekonomi, grundkurs",
+      "TEIO94 Entreprenörskap och idéutveckling.",
+      "Att kommunicera på främmande språk skall något av följande krav vara uppfyllt",
+      "Godkänt examensarbete skrivet på engelska",
+      "Godkänd kurs i engelska (eller annat främmande språk) om minst 6hp",
+      "Godkända utlandsstudier knutna till utbildningen under minst ett halvt år i icke-skandinaviskt land. Minst 30hp skall ha tillgodoräknats inom TMA-programmet.",
+      "Maximalt kan 18hp av kurser utanför programplanen, inom språk, ekonomi, ledarskap eller annat område relevant för utbildningen, räknas med i examen."
+    ]
+  },
+  "profiles_overview": [
+    "På programmet väljer studenten en masterprofil samt en teknisk inriktning.",
+    "Inom utbildningsprogrammet för teknisk matematik erbjuds följande två masterprofiler:",
+    "Kurskrav för en masterprofil:",
+    "Minst 4 kurser på avancerad nivå ska väljas av de inom profilen föreslagna kurserna. Profilens kurser framgår av programplanen.",
+    "Inom utbildningsprogrammet för teknisk matematik erbjuds följande tekniska inriktningar:",
+    "Kurskrav för en teknisk inriktning:",
+    "Samtliga obligatoriska kurser inom inriktningen. Inriktningens obligatoriska kurser framgår av programplanen.",
+    "Individuell teknisk inriktning",
+    "Det finns möjlighet att läsa kurser efter en individuell teknisk inriktning. Individuell inriktning upprättas i samråd med studievägledningen och beslut fattas av programnämnden efter ansökan. Ansökan om att få följa individuell teknisk inriktning skall vara välmotiverad. Individuell teknisk inriktning i samband med utlandsstudier upprättas i samråd med utbildningsledaren."
+  ],
+  "profiles": [
+    {
+      "profile_name": "En masterprofil omfattar 30 hp och består av obligatoriska och valbara kurser. Huvudområde är tillämpad matematik.",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "En teknisk inriktning omfattar minst 36 hp.",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Masterprofilerna och de tekniska inriktningarna påbörjas termin 7.",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Undantagsvis kan någon enstaka kurs efter beslut av programnämnden få bytas ut, se särskilda regler för masterprofilerna.",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Examensbeviset anger namnet på masterprofilen och vald inriktning.",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Beräkningsmatematik och analys /Computational Mathematics and Analysis",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Matematisk statistik och optimeringslära / Mathematical Statistics and Optimization",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Autonoma system /Autonomous Systems/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Biomedicinsk modellering och simulering /Biomedical Modeling and Simulation/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Datadriven verksamhetsutveckling / Data-driven Quality Improvement /",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Finansiell matematik /Financial Mathematics/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Fysik /Physics/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Maskininlärning och datadriven analys /Machine Learning and Data Science/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Matematiskt datorseende /Mathematical Computer Vision/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Teoretisk datalogi /Theoretical Computer Science/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    }
+  ],
+  "sections": [
+    {
+      "title": "Examenskrav",
+      "nodes": [
+        {
+          "type": "paragraph",
+          "text": "För att uppfylla krav för civilingenjörsexamen i teknisk matematik 300 hp, ska studenten med godkänt resultat, ha fullgjort:"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "samtliga obligatoriska kurser på programmet"
+            },
+            {
+              "text": "en masterprofil med tillhörande obligatoriska och valbara kurser omfattning enligt rubriken profiler, se ovan"
+            },
+            {
+              "text": "en inriktning med tillhörande obligatoriska och valbara kurser omfattning enligt rubriken profiler, se ovan"
+            },
+            {
+              "text": "valbara kurser i programplanen så att kravet på 300 hp uppnås"
+            },
+            {
+              "text": "minst 90 hp på avancerad nivå, inklusive examensarbete (30 hp) varav 60 hp (kurser + examensarbete) inom huvudområdet"
+            },
+            {
+              "text": "examensarbete omfattande 30 hp på avancerad nivå eller motsvarande examinerat vid Tekniska högskolan vid Linköpings universitet"
+            },
+            {
+              "text": "minst 45 hp sammantaget från kurser på grundläggande nivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Särskilda kurskrav"
+        },
+        {
+          "type": "paragraph",
+          "text": "För att uppfylla några av målen med utbildningen finns särskilda kurskrav (övriga mål uppfylls genom de obligatoriska kurserna)"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "Företags- och affärsmässiga villkor skall minst 6 hp vara godkända av följande kurser",
+              "subitems": [
+                {
+                  "text": "TEAE01 Industriell ekonomi, grundkurs"
+                },
+                {
+                  "text": "TEIO94 Entreprenörskap och idéutveckling."
+                }
+              ]
+            },
+            {
+              "text": "Att kommunicera på främmande språk skall något av följande krav vara uppfyllt",
+              "subitems": [
+                {
+                  "text": "Godkänt examensarbete skrivet på engelska"
+                },
+                {
+                  "text": "Godkänd kurs i engelska (eller annat främmande språk) om minst 6hp"
+                },
+                {
+                  "text": "Godkända utlandsstudier knutna till utbildningen under minst ett halvt år i icke-skandinaviskt land. Minst 30hp skall ha tillgodoräknats inom TMA-programmet."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Maximalt kan 18hp av kurser utanför programplanen, inom språk, ekonomi, ledarskap eller annat område relevant för utbildningen, räknas med i examen."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1210 @@
+{
+  "generated_at": "2025-10-15T21:10:25.570516+00:00",
+  "programs": [
+    {
+      "program_code": "6CITE",
+      "summary": {
+        "req_profile_hp": null,
+        "req_advanced_hp": 90,
+        "req_courses": [
+          "TFYB12",
+          "TFYA87"
+        ],
+        "notes": [
+          "För att uppfylla civilingenjörsexamen i informationsteknologi, 300 hp, skall studenten, med godkänt resultat, ha fullgjort:",
+          "samtliga obligatoriska kurser ur programplanen",
+          "en masterprofil med tillhörande obligatoriska och valbara kurser",
+          "valbara kurser ur programplanen så att 300 hp uppnås. Andra kurser kan, efter särskilt beslut av programnämnden, inräknas.",
+          "kursfordringar om minst 90 hp på avancerad nivå. Där ska ingå:",
+          "kurser om minst 30 hp på avancerad nivå inom huvudområdet för masterexamen.",
+          "examensarbete på 30 hp på avancerad nivå inom huvudområdet för masterexamen.",
+          "examensarbete på 30 hp på avancerad nivå examinerat på Tekniska högskolan vid Linköpings universitet.",
+          "minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls via obligatoriska kurser på programmet.",
+          "För studier inom Tekniska högskolans utbytesprogram görs en helhetsbedömning så att motsvarande nivå uppnåtts. Detta innebär inga specifika kurskrav, kurserna skall läsas i linje med programmets inriktning.",
+          "Kurser som överlappar varandra innehållsmässigt får inte ingå i examen samtidigt. Om kurser delvis överlappar varandra kan del av kurs få räknas in. Beslut i dessa fall görs av programnämnden.",
+          "Maximalt kan 30 hp av kurser som inte är klassade som teknik, naturvetenskap eller medicin räknas med i programexamen.",
+          "Minst en av följande kurser vara avklarad med godkänt resultat:",
+          "TFYB12 Fysik för informationsteknologi",
+          "TFYA87 Fysik och mekanik"
+        ]
+      },
+      "profiles": [
+        {
+          "profile_name": "AI och maskininlärning",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå."
+          ]
+        },
+        {
+          "profile_name": "Datorsystem",
+          "req_profile_hp": 48,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 48 hp ska ingå."
+          ]
+        },
+        {
+          "profile_name": "Industriell ekonomi",
+          "req_profile_hp": null,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska kurser i profilen, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
+          ]
+        },
+        {
+          "profile_name": "Medicinsk informatik",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
+          ]
+        },
+        {
+          "profile_name": "Programmering och algoritmer",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TDDD20",
+            "TDDE34",
+            "TDDD14",
+            "TDDD08",
+            "TATA64"
+          ],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå.",
+            "Därav minst två av TATA64, TDDD08, TDDD14, TDDD20, TDDE34"
+          ]
+        },
+        {
+          "profile_name": "Spelprogrammering",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå."
+          ]
+        },
+        {
+          "profile_name": "Storskalig mjukvaruutveckling",
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 30 hp på avancerad nivå."
+          ]
+        },
+        {
+          "profile_name": "Säkra system",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå."
+          ]
+        }
+      ],
+      "source_url": "https://studieinfo.liu.se/program/6cite"
+    },
+    {
+      "program_code": "6CDDD",
+      "summary": {
+        "req_profile_hp": null,
+        "req_advanced_hp": 90,
+        "req_courses": [
+          "TANA21",
+          "TANA24"
+        ],
+        "notes": [
+          "För att uppfylla krav för civilingenjörsexamen i datateknik, 300 hp, skall studenten, med godkänt resultat ha fullgjort:",
+          "samtliga obligatoriska kurser ur programplanen",
+          "en masterprofil med tillhörande obligatoriska och valbara kurser",
+          "valbara kurser ur programplanen så att 300 hp uppnås. Andra kurser kan, efter särskilt beslut av programnämnden, inräknas.",
+          "kursfordringar om minst 90 hp på avancerad nivå. Där ska ingå:",
+          "kurser om minst 30 hp på avancerad nivå inom huvudområdet för masterexamen.",
+          "examensarbete på 30 hp på avancerad nivå inom huvudområdet för masterexamen.",
+          "examensarbete på 30 hp på avancerad nivå examinerat på Tekniska högskolan vid Linköpings universitet.",
+          "minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls via obligatoriska kurser på programmet.",
+          "För studier inom Tekniska högskolans utbytesprogram görs en helhetsbedömning så att motsvarande nivå uppnåtts. Det innebär inga specifika kurskrav, kurserna skall läsas i linje med programmets inriktning.",
+          "Kurser som överlappar varandra innehållsmässigt får inte ingå i examen samtidigt. Om kurser delvis överlappar varandra kan del av kurs få räknas in. Kurser lästa utanför programmet kan få räknas som valbar kurs. Beslut i båda dessa fall görs av programnämnden.",
+          "Maximalt kan 30 hp av kurser som inte är klassade som teknik, naturvetenskap eller medicin räknas med i examen.",
+          "Särskilda kurskrav",
+          "Minst en av följande kurser vara avklarad med godkänt resultat:",
+          "TANA21 Beräkningsmatematik",
+          "TANA24 Beräkningsmatematik för datateknik"
+        ]
+      },
+      "profiles": [
+        {
+          "profile_name": "AI och maskininlärning",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
+          ]
+        },
+        {
+          "profile_name": "Autonoma system",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
+          ]
+        },
+        {
+          "profile_name": "Datorseende och signalanalys",
+          "req_profile_hp": 36,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå"
+          ]
+        },
+        {
+          "profile_name": "Datorsystem",
+          "req_profile_hp": 48,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 48 hp ska ingå"
+          ]
+        },
+        {
+          "profile_name": "Elektronik",
+          "req_profile_hp": 36,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå"
+          ]
+        },
+        {
+          "profile_name": "Industriell ekonomi",
+          "req_profile_hp": null,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska kurser i profilen, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
+          ]
+        },
+        {
+          "profile_name": "Medicinsk informatik",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
+          ]
+        },
+        {
+          "profile_name": "Programmering och algoritmer",
+          "req_profile_hp": 42,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TDDD20",
+            "TDDE34",
+            "TDDD14",
+            "TDDD08",
+            "TATA64"
+          ],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 42 hp varav 30 hp på avancerad nivå.",
+            "Därav minst två av TATA64, TDDD08, TDDD14, TDDD20, TDDE34"
+          ]
+        },
+        {
+          "profile_name": "Spelprogrammering",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
+          ]
+        },
+        {
+          "profile_name": "Storskalig mjukvaruutveckling",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
+          ]
+        },
+        {
+          "profile_name": "System on chip",
+          "req_profile_hp": 36,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå."
+          ]
+        },
+        {
+          "profile_name": "Säkra system",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå."
+          ]
+        }
+      ],
+      "source_url": "https://studieinfo.liu.se/program/6cddd"
+    },
+    {
+      "program_code": "6CDPU",
+      "summary": {
+        "req_profile_hp": 60,
+        "req_advanced_hp": 90,
+        "req_courses": [],
+        "notes": [
+          "För att uppfylla krav för civilingenjörsexamen i design- och produktutveckling, 300 hp, skall studenten ha fullgjort:",
+          "kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser samt valfria kurser ur programplanen inklusive examensarbete så att 300 hp uppnås.",
+          "specialisering om minst 60 hp inom samma masterprofil (inkl. projektkurs)",
+          "kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:",
+          "kurser om minst 30 hp på avancerad nivå inom huvudområdet",
+          "examensarbete på 30 hp på avancerad nivå inom huvudområdet",
+          "kraven för godkänt examensarbete examinerat vid Tekniska högskolan vid Linköpings universitet.",
+          "minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet."
+        ]
+      },
+      "profiles": [],
+      "source_url": "https://studieinfo.liu.se/program/6cdpu"
+    },
+    {
+      "program_code": "6CEMM",
+      "summary": {
+        "req_profile_hp": 60,
+        "req_advanced_hp": 90,
+        "req_courses": [],
+        "notes": [
+          "För att uppfylla krav för civilingenjörsexamen i energi-miljö-management, 300 hp, skall studenten ha fullgjort:",
+          "kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser samt valfria kurser ur programplanen inklusive examensarbete så att 300 hp uppnås.",
+          "specialisering om minst 60 hp inom samma masterprofil (inkl. projektkurs)",
+          "kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:",
+          "kurser om minst 30 hp på avancerad nivå inom huvudområdet",
+          "examensarbete på 30 hp på avancerad nivå inom huvudområdet",
+          "kraven för godkänt examensarbete examinerat vid Tekniska högskolan vid Linköpings universitet.",
+          "minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet."
+        ]
+      },
+      "profiles": [],
+      "source_url": "https://studieinfo.liu.se/program/6cemm"
+    },
+    {
+      "program_code": "6CIII",
+      "summary": {
+        "req_profile_hp": null,
+        "req_advanced_hp": 90,
+        "req_courses": [],
+        "notes": [
+          "För att uppfylla krav för civilingenjörsexamen i industriell ekonomi, 300 hp, ska studenten, med godkänt resultat, ha fullgjort:",
+          "Samtliga obligatoriska kurser från programplanen.",
+          "Minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser från programplanen.",
+          "Teknisk inriktning om minst 70 hp. Däri ska ingå:",
+          "kandidatprojekt på G2-nivå omfattande minst 15 hp",
+          "Minst 90 hp på A-nivå. Däri ska ingå:",
+          "kurser om minst 30 hp på avancerad nivå inom huvudområde Industriell ekonomi",
+          "kurser om minst 30 hp på avancerad nivå inom vald masterprofil",
+          "examensarbete på 30 hp på avancerad nivå inom vald masterprofil",
+          "Valbara kurser från programplanen så att kravet på minst 300 hp uppnås varav högst 12 hp språk/kultur.",
+          "Examensarbete omfattande 30 hp på A-nivå eller motsvarande examinerat vid Tekniska högskolan vid Linköpings universitet."
+        ]
+      },
+      "profiles": [
+        {
+          "profile_name": "Digital affärsutveckling /Digital Business Development",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Finans /Finance/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Industriell marknadsföring /Industrial Marketing/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": [
+            "Två av kurserna som markeras med o/v i programplanen för Industriell marknadsföring ska ingå i examen."
+          ]
+        },
+        {
+          "profile_name": "Kvalitets- och verksamhetsutveckling /Quality Technology and Management/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": [
+            "En av kurserna som markeras med o/v i programplanen för Kvalitets- och verksamhetsutveckling ska ingå i examen."
+          ]
+        },
+        {
+          "profile_name": "Logistik och supply chain management /Logistics and Supply Chain Management/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": [
+            "Två av kurserna som markeras med o/v i programplanen för Logistik och supply chain management ska ingå i examen."
+          ]
+        },
+        {
+          "profile_name": "Produktionsledning /Operations Management/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Projekt, innovation och entreprenörskap /Project, Innovation and Entrepreneurship/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Strategi och styrning /Strategic Management and Control/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Datateknik /Computer Science and Engineering/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Elektroteknik /Electrical Engineering/ - individuell masterprofil, kräver beslut av programnämnden",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Energi- och miljöteknik /Energy and Environmental Engineering/ - individuell masterprofil, kräver beslut av programnämnden",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Maskinteknik /Mechanical Engineering/ - individuell masterprofil, kräver beslut av programnämnden",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Tillämpad matematik /Applied Mathematics/ - masterprofilen Finansiell Matematik om minst 60 hp kurser på avancerad nivå + 30 hp examensarbete från civilingenjörsprogrammet i Teknisk fysik och elektroteknik, 6CYYY får ingå som masterprofil på I-programmet.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        }
+      ],
+      "source_url": "https://studieinfo.liu.se/program/6ciii"
+    },
+    {
+      "program_code": "6CKEB",
+      "summary": {
+        "req_profile_hp": null,
+        "req_advanced_hp": 90,
+        "req_courses": [
+          "TFTB52",
+          "TFKE66",
+          "TAMS41"
+        ],
+        "notes": [
+          "För att uppfylla krav för civilingenjörsexamen i kemisk biologi, 300 hp, skall studenten ha fullgjort:",
+          "kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser kompletterat med valbara kurser ur programplanen (inklusive kandidatprojekt och examensarbete) så att 300 hp uppnås.",
+          "i de obligatoriska kurserna ingår att välja en extra kurs i matematik ur utbudet markerade o/v i programplanen.",
+          "i de obligatoriska kurserna ingår även att välja en kurs i affärsmässighet och industriella perspektiv ur utbudet markerade o/v i programplanen.",
+          "kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:",
+          "kurser om minst 30 hp på avancerad nivå inom huvudområdet",
+          "examensarbete på 30 hp på avancerad nivå inom huvudområdet",
+          "följt programplanen för en masterprofil alternativt följt en godkänd individuell masterprofil.",
+          "kraven för godkänt kandidatprojekt",
+          "minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet.",
+          "kraven för godkänt examensarbete examinerat vid tekniska fakulteten vid Linköpings universitet.",
+          "När kraven för civilingenjörsexamen i kemisk biologi är uppfyllda är även kraven för teknologie masterexamen inom relevant huvudområde uppfyllda och därmed utfärdas två examina.",
+          "Uppfylls kraven för en profil anges detta i examensbeviset.",
+          "Kurser som överlappar varandra innehållsmässigt får ej ingå i examen samtidigt. Om kurser delvis överlappar varandra kan del av kurs få räknas in. Beslut av dessa fall görs av programnämnden.",
+          "För studier inom tekniska fakultetens utbytesprogram görs en helhetsbedömning att motsvarande nivå uppnåtts. Detta innebär inga specifika kurskrav, men kurserna skall läsas i linje med programmets inriktning.",
+          "Särskilda kurskrav för individuell profil",
+          "I en individuell profil skall följande programobligatoriska kurser ingå:",
+          "Projektkurs TFKE66/TFTB52 eller motsvarande, minst 6 hp",
+          "TAMS41 Statistisk modellering med regressionsmetoder",
+          "En ytterligare kurs i matematik/tillämpning av matematik ur utbudet markerade o/v i programplanen, eller motsvarande, minst 6 hp",
+          "En kurs i affärsmässighet och industriella perspektiv ur utbudet markerade o/v i programplanen, eller motsvarande, minst 6 hp",
+          "I övrigt gäller examenskraven för programmet."
+        ]
+      },
+      "profiles": [
+        {
+          "profile_name": "Protein Science and Technology / Protein Science and Technology",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Industriella bioprocesser / Industrial Bioprocesses",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "För profilen Protein Science and Technology ska en av följande kurser väljas: TEAE01, TMQU46, TMQU03, TEIO94, TEIO29, TPPE82.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "För profilen Industriella bioprocesser ska en av följande kurser väljas: TEAE01, TEIO94, TEIO29, TPPE82, TEIO90, TMQU12, TMQU31.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        }
+      ],
+      "source_url": "https://studieinfo.liu.se/program/6ckeb"
+    },
+    {
+      "program_code": "6CMED",
+      "summary": {
+        "req_profile_hp": null,
+        "req_advanced_hp": 90,
+        "req_courses": [
+          "TKMJ24",
+          "TKMJ15",
+          "TGTU94",
+          "TGTU84",
+          "TFYA85",
+          "TRTE21",
+          "TEAE01",
+          "TEIO94",
+          "TBMI32",
+          "TEIO95"
+        ],
+        "notes": [
+          "För att uppfylla krav för civilingenjörsexamen i medicinsk teknik 300 hp, ska studenten med godkänt resultat, ha fullgjort:",
+          "samtliga obligatoriska kurser på programmet",
+          "en masterprofil med tillhörande obligatoriska och valbara kurser",
+          "valbara kurser i programplanen så att kravet på 300 hp uppnås",
+          "minst 90 hp på avancerad nivå, inklusive examensarbete (30 hp) varav 60 hp (kurser + examensarbete) inom huvudområdet",
+          "ett examensarbete omfattande 30 hp på avancerad nivå eller motsvarande examinerat vid Tekniska högskolan vid Linköpings universitet",
+          "minst 45 hp sammantaget från kurser på grundläggande nivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet.",
+          "Särskilda kurskrav",
+          "För att uppfylla målen under rubriken (se ovan):",
+          "Samhälleliga villkor inklusive ekonomiskt, socialt och ekologiskt hållbar utveckling (MTS)",
+          "TKMJ24 Miljöteknik",
+          "TKMJ15 Miljömanagement",
+          "TGTU94 Teknik och etik",
+          "TGTU84 Mångfald och genus inom teknikutveckling",
+          "TFYA85 Alternativa energikällor och deras tillämpningar",
+          "TRTE21 E-hälsa: från idé till genomslag",
+          "ska minst 6 hp läsas med godkänt resultat bland kurserna",
+          "Företags- och affärsmässiga villkor",
+          "TEAE01 Industriell ekonomi",
+          "TEIO94 Entreprenörskap och idéutveckling",
+          "TBMI32 E-hälsa: från idé till genomslag",
+          "TEIO94 och TEIO95 eller TBMI32 får ej samtidigt räknas med i examen.",
+          "Att kommunicera på främmande språk",
+          "Godkänt examensarbete skrivet på engelska",
+          "Godkänt resultat på kurs i engelska (eller annat främmande språk) om minst 6hp",
+          "Utlandsstudier knutna till utbildningen under minst ett halvt år i icke-skandinaviskt land. Minst 30 hp ska ha tillgodoräknats inom MED-programmet.",
+          "ska något av följande krav vara uppfyllt",
+          "Maximalt kan 18hp av kurser utanför programplanen, inom språk, ekonomi, ledarskap eller annat område relevant för utbildningen, räknas med i examen."
+        ]
+      },
+      "profiles": [
+        {
+          "profile_name": "En masterprofil består av obligatoriska och valbara kurser. Möjliga huvudområden är elektroteknik, medicinsk teknik eller teknisk fysik.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Masterprofilerna påbörjas termin 7.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Undantagsvis kan någon enstaka kurs efter beslut av programnämnden få bytas ut, se särskilda regler för masterprofilerna.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Examensbeviset anger namnet på masterprofilen som inriktning.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Medicinsk bildanalys och visualisering /Biomedical Image Analysis and Visualization/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Medicintekniska modeller /Models in Biomedical Engineering/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "E-hälsa /eHealth/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Medicintekniska material /Biomedical Engineering Materials/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Medicinsk bildanalys och visualisering",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Medicintekniska modeller",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "E-hälsa",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Medicintekniska material",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        }
+      ],
+      "source_url": "https://studieinfo.liu.se/program/6cmed"
+    },
+    {
+      "program_code": "6CMJU",
+      "summary": {
+        "req_profile_hp": null,
+        "req_advanced_hp": 90,
+        "req_courses": [
+          "TAOP07",
+          "TAOP33",
+          "TAOP88"
+        ],
+        "notes": [
+          "För att uppfylla krav för civilingenjörsexamen i mjukvaruteknik, 300 hp, skall studenten ha fullgjort:",
+          "kursfordringar med godkänt resultat omfattande samtliga obligatoriska kurser och valfria kurser ur programplanen inklusive examensarbete så att 300 hp uppnås. Andra kurser kan, efter särskilt beslut av programnämnden, inräknas.",
+          "kursfordringar så att regelverket för en profil uppnås.",
+          "kursfordringar om minst 90 hp på avancerad nivå. Där ska ingå:",
+          "kurser om minst 30 hp på avancerad nivå inom huvudområdet för masterexamen.",
+          "examensarbete på 30 hp på avancerad nivå inom huvudområdet för masterexamen.",
+          "examensarbete examinerat på Tekniska högskolan vid Linköpings universitet.",
+          "minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls via obligatoriska kurser på programmet.",
+          "För studier inom Tekniska högskolans utbytesprogram görs en helhetsbedömning så att motsvarande nivå uppnåtts. Detta innebär inga specifika kurskrav, kurserna skall läsas i linje med programmets inriktning.",
+          "Kurser som överlappar varandra innehållsmässigt får inte ingå i examen samtidigt. Om kurser delvis överlappar varandra kan del av kurs få räknas in. Beslut i dessa fall görs av programnämnden.",
+          "Särskilda kurskrav:",
+          "Minst en av följande kurser vara avklarad med godkänt resultat:",
+          "TAOP07 Optimeringslära grundkurs",
+          "TAOP33 Kombinatorisk optimering gk",
+          "TAOP88 Optimering för ingenjörer",
+          "Maximalt kan 30 hp av kurser som inte är klassade som teknik, naturvetenskap eller medicin räknas med i examen."
+        ]
+      },
+      "profiles": [
+        {
+          "profile_name": "AI och maskininlärning",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå."
+          ]
+        },
+        {
+          "profile_name": "Industriell ekonomi",
+          "req_profile_hp": null,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska kurser i profilen, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
+          ]
+        },
+        {
+          "profile_name": "Medicinsk informatik",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
+          ]
+        },
+        {
+          "profile_name": "Programmering och algoritmer",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TDDD08",
+            "TATA64",
+            "TDDD20",
+            "TDDE34"
+          ],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30hp på avancerad nivå.",
+            "Därav minst en av TATA64, TDDD08, TDDD20, TDDE34."
+          ]
+        },
+        {
+          "profile_name": "Spelprogrammering",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36hp varav 30hp på avancerad nivå."
+          ]
+        },
+        {
+          "profile_name": "Storskalig mjukvaruutveckling",
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 30 hp på avancerad nivå."
+          ]
+        },
+        {
+          "profile_name": "Säkra system",
+          "req_profile_hp": 36,
+          "req_advanced_hp": 30,
+          "req_courses": [],
+          "notes": [
+            "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå."
+          ]
+        }
+      ],
+      "source_url": "https://studieinfo.liu.se/program/6cmju"
+    },
+    {
+      "program_code": "6CMMM",
+      "summary": {
+        "req_profile_hp": 60,
+        "req_advanced_hp": 90,
+        "req_courses": [],
+        "notes": [
+          "För att uppfylla krav för civilingenjörsexamen i maskinteknik, 300 hp, skall studenten ha fullgjort:",
+          "kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser samt valfria kurser ur programplanen inklusive examensarbete så att 300 hp uppnås.",
+          "masterprofil om minst 60 hp inom samma masterprofil (inkl. projektkurs)",
+          "kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:",
+          "kurser om minst 18 hp på avancerad nivå inom huvudområdet Maskinteknik",
+          "kurser om minst 30 hp på avancerad nivå inom huvudområdet för masterexamen",
+          "examensarbete på 30 hp på avancerad nivå inom huvudområdet för masterexamen",
+          "kraven för godkänt examensarbete examinerat vid Tekniska högskolan vid Linköpings universitet.",
+          "minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet."
+        ]
+      },
+      "profiles": [],
+      "source_url": "https://studieinfo.liu.se/program/6cmmm"
+    },
+    {
+      "program_code": "6CTBI",
+      "summary": {
+        "req_profile_hp": null,
+        "req_advanced_hp": 90,
+        "req_courses": [
+          "TFTB52",
+          "TAMS41"
+        ],
+        "notes": [
+          "För att uppfylla krav för civilingenjörsexamen i teknisk biologi, 300 hp, skall studenten ha fullgjort:",
+          "kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser kompletterat med valbara kurser ur programplanen (inklusive kandidatprojekt och examensarbete) så att 300 hp uppnås.",
+          "I de obligatoriska kurserna ingår att välja en extra kurs i matematik ur utbudet markerade o/v i programplanen.",
+          "I de obligatoriska kurserna ingår även att välja en kurs i affärsmässighet och industriella perspektiv ur utbudet markerade o/v i programplanen.",
+          "kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:",
+          "kurser om minst 30 hp på avancerad nivå inom huvudområdet",
+          "examensarbete på 30 hp på avancerad nivå inom huvudområdet",
+          "följt programplanen för en masterprofil alternativt följt en godkänd individuell masterprofil.",
+          "kraven för godkänt kandidatprojekt",
+          "minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet.",
+          "kraven för godkänt examensarbete examinerat vid tekniska fakulteten vid Linköpings universitet.",
+          "När kraven för civilingenjörsexamen i teknisk biologi är uppfyllda är även kraven för teknologie masterexamen inom relevant huvudområde uppfyllda och därmed utfärdas två examina.",
+          "Uppfylls kraven för en profil anges detta i examensbeviset.",
+          "Kurser som överlappar varandra innehållsmässigt får ej ingå i examen samtidigt. Om kurser delvis överlappar varandra kan del av kurs få räknas in. Beslut i dessa fall tas av programnämnden.",
+          "För studier inom tekniska fakultetens utbytesprogram görs en helhetsbedömning att motsvarande nivå uppnåtts. Detta innebär inga specifika kurskrav, men kurserna skall läsas i linje med programmets inriktning.",
+          "Särskilda kurskrav för individuell profil",
+          "I en individuell profil skall följande programobligatoriska kurser ingå:",
+          "Projektkurs TFTB52 eller motsvarande, minst 6 hp",
+          "TAMS41 Statistisk modellering med regressionsmetoder",
+          "En ytterligare kurs i matematik/tillämpning av matematik ur utbudet markerade o/v i programplanen, eller motsvarande, minst 6 hp",
+          "En kurs i affärsmässighet och industriella perspektiv ur utbudet markerade o/v i programplanen, eller motsvarande, minst 6 hp",
+          "I övrigt gäller examenskraven för programmet."
+        ]
+      },
+      "profiles": [
+        {
+          "profile_name": "Industriella bioprocesser / Industrial Bioprocesses",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Bioengineering / Bioengineering",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "För profilen Bioengineering ska en av följande kurser väljas: TEAE01, TMQU46, TMQU03, TEIO94, TEIO29, TPPE82.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "För profilen Industriella bioprocesser ska en av följande kurser väljas: TEAE01, TEIO94, TEIO29, TPPE82, TEIO90, TMQU12, TMQU31.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        }
+      ],
+      "source_url": "https://studieinfo.liu.se/program/6ctbi"
+    },
+    {
+      "program_code": "6CTMA",
+      "summary": {
+        "req_profile_hp": null,
+        "req_advanced_hp": 90,
+        "req_courses": [
+          "TEAE01",
+          "TEIO94"
+        ],
+        "notes": [
+          "För att uppfylla krav för civilingenjörsexamen i teknisk matematik 300 hp, ska studenten med godkänt resultat, ha fullgjort:",
+          "samtliga obligatoriska kurser på programmet",
+          "en masterprofil med tillhörande obligatoriska och valbara kurser omfattning enligt rubriken profiler, se ovan",
+          "en inriktning med tillhörande obligatoriska och valbara kurser omfattning enligt rubriken profiler, se ovan",
+          "valbara kurser i programplanen så att kravet på 300 hp uppnås",
+          "minst 90 hp på avancerad nivå, inklusive examensarbete (30 hp) varav 60 hp (kurser + examensarbete) inom huvudområdet",
+          "examensarbete omfattande 30 hp på avancerad nivå eller motsvarande examinerat vid Tekniska högskolan vid Linköpings universitet",
+          "minst 45 hp sammantaget från kurser på grundläggande nivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet.",
+          "Särskilda kurskrav",
+          "För att uppfylla några av målen med utbildningen finns särskilda kurskrav (övriga mål uppfylls genom de obligatoriska kurserna)",
+          "Företags- och affärsmässiga villkor skall minst 6 hp vara godkända av följande kurser",
+          "TEAE01 Industriell ekonomi, grundkurs",
+          "TEIO94 Entreprenörskap och idéutveckling.",
+          "Att kommunicera på främmande språk skall något av följande krav vara uppfyllt",
+          "Godkänt examensarbete skrivet på engelska",
+          "Godkänd kurs i engelska (eller annat främmande språk) om minst 6hp",
+          "Godkända utlandsstudier knutna till utbildningen under minst ett halvt år i icke-skandinaviskt land. Minst 30hp skall ha tillgodoräknats inom TMA-programmet.",
+          "Maximalt kan 18hp av kurser utanför programplanen, inom språk, ekonomi, ledarskap eller annat område relevant för utbildningen, räknas med i examen."
+        ]
+      },
+      "profiles": [
+        {
+          "profile_name": "En masterprofil omfattar 30 hp och består av obligatoriska och valbara kurser. Huvudområde är tillämpad matematik.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "En teknisk inriktning omfattar minst 36 hp.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Masterprofilerna och de tekniska inriktningarna påbörjas termin 7.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Undantagsvis kan någon enstaka kurs efter beslut av programnämnden få bytas ut, se särskilda regler för masterprofilerna.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Examensbeviset anger namnet på masterprofilen och vald inriktning.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Beräkningsmatematik och analys /Computational Mathematics and Analysis",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Matematisk statistik och optimeringslära / Mathematical Statistics and Optimization",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Autonoma system /Autonomous Systems/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Biomedicinsk modellering och simulering /Biomedical Modeling and Simulation/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Datadriven verksamhetsutveckling / Data-driven Quality Improvement /",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Finansiell matematik /Financial Mathematics/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Fysik /Physics/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Maskininlärning och datadriven analys /Machine Learning and Data Science/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Matematiskt datorseende /Mathematical Computer Vision/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Teoretisk datalogi /Theoretical Computer Science/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        }
+      ],
+      "source_url": "https://studieinfo.liu.se/program/6ctma"
+    },
+    {
+      "program_code": "6CYYY",
+      "summary": {
+        "req_profile_hp": null,
+        "req_advanced_hp": 90,
+        "req_courses": [
+          "TKMJ24",
+          "TKMJ15",
+          "TGTU94",
+          "TGTU84",
+          "TFYA85",
+          "TRTE21",
+          "TEAE01",
+          "TEIO94"
+        ],
+        "notes": [
+          "För att uppfylla kraven för civilingenjörsexamen i teknisk fysik och elektroteknik 300 hp, skall studenten, med godkänt resultat, ha fullgjort:",
+          "samtliga obligatoriska kurser på programmet",
+          "en masterprofil med tillhörande obligatoriska och valbara kurser",
+          "valbara kurser i programplanen så att kravet på 300 hp uppnås",
+          "minst 90 hp på avancerad nivå, inklusive examensarbete (30 hp) varav 60 hp (kurser + examensarbete) inom huvudområdet",
+          "ett examensarbete omfattande 30 hp på avancerad nivå eller motsvarande examinerat vid Tekniska högskolan vid Linköpings universitet",
+          "minst 45 hp sammantaget från kurser på grundläggande nivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet.",
+          "Särskilda kurskrav",
+          "För att uppfylla målen under rubriken (se ovan)",
+          "Samhälleliga villkor inklusive ekonomiskt, socialt och ekologiskt hållbar utveckling (MTS) skall minst 6 hp vara godkända av följande kurser;",
+          "TKMJ24 Miljöteknik",
+          "TKMJ15 Miljömanagement",
+          "TGTU94 Teknik och etik",
+          "TGTU84 Mångfald och genus inom teknikutveckling",
+          "TFYA85 Alternativa energikällor och deras tillämpningar",
+          "TRTE21 Kemi för rening och återvinning",
+          "Företags- och affärsmässiga villkor skall minst 6 hp vara godkända av följande kurser",
+          "TEAE01 Industriell ekonomi",
+          "TEIO94 Entreprenörskap och idéutveckling",
+          "Att kommunicera på främmande språk skall något av följande krav vara uppfyllt",
+          "Godkänt examensarbete skrivet på engelska",
+          "Godkänd kurs i engelska (eller annat främmande språk) om minst 6hp",
+          "Godkända utlandsstudier knutna till utbildningen under minst ett halvt år i icke-skandinaviskt land. Minst 30hp skall ha tillgodoräknats inom Y-programmet",
+          "Maximalt kan 18hp av kurser utanför programplanen, inom språk, ekonomi, ledarskap eller annat område relevant för utbildningen, räknas med i examen."
+        ]
+      },
+      "profiles": [
+        {
+          "profile_name": "En masterprofil omfattar 42-54 hp och består av obligatoriska och valbara kurser. Möjliga huvudområden är elektroteknik, tillämpad matematik, medicinsk teknik, teknisk fysik eller datateknik.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Masterprofilerna påbörjas termin 7.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Undantagsvis kan någon enstaka kurs efter beslut av programnämnden få bytas ut, se särskilda regler för masterprofilerna.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Examensbeviset anger namnet på masterprofilen som inriktning.",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Datorseende och signalanalys /Computer Vision and Signal Analysis/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Inbyggda digitala system /Embedded digital systems/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Kommunikation /Communication/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Mekatronik /Mechanics and Control/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Mikroelektronik/Micro electronics/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Styr- och informationssystem /Control and Information Systems/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Datadriven analys och maskinintelligens /Data Science and Machine Intelligence/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Medicinsk teknik /Biomedical Engineering/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Fotonik och kvantteknologi /Photonics and Quantum Technology/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Teknisk fysik - Material- och nanofysik /Applied Physics - Materials and Nano Physics/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Teknisk fysik - Teori, modellering och datorberäkningar /Applied Physics - Theory, Modelling and Computation/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Finansiell matematik /Financial Mathematics/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Teknisk matematik /Engineering Mathematics/",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Datorseende och signalanalys",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Inbyggda digitala system",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Kommunikation",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Mekatronik",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Mikroelektronik",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Styr- och informationssystem",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Datadriven analys och maskinintelligens",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Medicinsk teknik",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Fotonik och kvantteknologi",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Teknisk fysik - Material- och nanofysik",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Teknisk fysik - Teori, modellering och datorberäkningar",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Finansiell matematik",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        },
+        {
+          "profile_name": "Teknisk matematik",
+          "req_profile_hp": null,
+          "req_advanced_hp": null,
+          "req_courses": [],
+          "notes": []
+        }
+      ],
+      "source_url": "https://studieinfo.liu.se/program/6cyyy"
+    }
+  ]
+}

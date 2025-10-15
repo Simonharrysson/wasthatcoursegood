@@ -1,0 +1,10 @@
+Examenskrav
+För att uppfylla krav för civilingenjörsexamen i maskinteknik, 300 hp, skall studenten ha fullgjort:
+- kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser samt valfria kurser ur programplanen inklusive examensarbete så att 300 hp uppnås.
+- masterprofil om minst 60 hp inom samma masterprofil (inkl. projektkurs)
+- kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:
+- kurser om minst 18 hp på avancerad nivå inom huvudområdet Maskinteknik
+- kurser om minst 30 hp på avancerad nivå inom huvudområdet för masterexamen
+- examensarbete på 30 hp på avancerad nivå inom huvudområdet för masterexamen
+- kraven för godkänt examensarbete examinerat vid Tekniska högskolan vid Linköpings universitet.
+- minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet.

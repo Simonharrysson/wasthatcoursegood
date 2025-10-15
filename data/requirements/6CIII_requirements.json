@@ -1,0 +1,180 @@
+{
+  "program_code": "6CIII",
+  "source_url": "https://studieinfo.liu.se/program/6ciii",
+  "scraped_at": "2025-10-15T21:10:18.202213+00:00",
+  "summary": {
+    "req_profile_hp": null,
+    "req_advanced_hp": 90,
+    "req_courses": [],
+    "notes": [
+      "För att uppfylla krav för civilingenjörsexamen i industriell ekonomi, 300 hp, ska studenten, med godkänt resultat, ha fullgjort:",
+      "Samtliga obligatoriska kurser från programplanen.",
+      "Minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser från programplanen.",
+      "Teknisk inriktning om minst 70 hp. Däri ska ingå:",
+      "kandidatprojekt på G2-nivå omfattande minst 15 hp",
+      "Minst 90 hp på A-nivå. Däri ska ingå:",
+      "kurser om minst 30 hp på avancerad nivå inom huvudområde Industriell ekonomi",
+      "kurser om minst 30 hp på avancerad nivå inom vald masterprofil",
+      "examensarbete på 30 hp på avancerad nivå inom vald masterprofil",
+      "Valbara kurser från programplanen så att kravet på minst 300 hp uppnås varav högst 12 hp språk/kultur.",
+      "Examensarbete omfattande 30 hp på A-nivå eller motsvarande examinerat vid Tekniska högskolan vid Linköpings universitet."
+    ]
+  },
+  "profiles_overview": [
+    "Inför den sjunde terminen på programmet väljer studenten masterprofil.",
+    "Den totala omfattningen på masterprofilen är minst 60 hp på avancerad nivå inklusive examensarbete.",
+    "Inom utbildningen erbjuds följande masterprofiler med huvudområde industriell ekonomi:",
+    "Examenskravet om minst 30 hp på avancerad nivå inom huvudområde Industriell ekonomi uppfylls av obligatoriska och valbara kurser inom profilen.",
+    "Det är även möjligt att välja en masterprofil inom något av följande huvudområden:",
+    "Examenskravet om minst 30 hp på avancerad nivå inom huvudområde Industriell ekonomi ska för dessa profiler uppfyllas av valbara kurser inom programplanen. Minst 18 av dessa 30 hp ska ingå i en enskild profil inom huvudområde Industriell ekonomi."
+  ],
+  "profiles": [
+    {
+      "profile_name": "Digital affärsutveckling /Digital Business Development",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Finans /Finance/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Industriell marknadsföring /Industrial Marketing/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": [
+        "Två av kurserna som markeras med o/v i programplanen för Industriell marknadsföring ska ingå i examen."
+      ]
+    },
+    {
+      "profile_name": "Kvalitets- och verksamhetsutveckling /Quality Technology and Management/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": [
+        "En av kurserna som markeras med o/v i programplanen för Kvalitets- och verksamhetsutveckling ska ingå i examen."
+      ]
+    },
+    {
+      "profile_name": "Logistik och supply chain management /Logistics and Supply Chain Management/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": [
+        "Två av kurserna som markeras med o/v i programplanen för Logistik och supply chain management ska ingå i examen."
+      ]
+    },
+    {
+      "profile_name": "Produktionsledning /Operations Management/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Projekt, innovation och entreprenörskap /Project, Innovation and Entrepreneurship/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Strategi och styrning /Strategic Management and Control/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Datateknik /Computer Science and Engineering/",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Elektroteknik /Electrical Engineering/ - individuell masterprofil, kräver beslut av programnämnden",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Energi- och miljöteknik /Energy and Environmental Engineering/ - individuell masterprofil, kräver beslut av programnämnden",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Maskinteknik /Mechanical Engineering/ - individuell masterprofil, kräver beslut av programnämnden",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Tillämpad matematik /Applied Mathematics/ - masterprofilen Finansiell Matematik om minst 60 hp kurser på avancerad nivå + 30 hp examensarbete från civilingenjörsprogrammet i Teknisk fysik och elektroteknik, 6CYYY får ingå som masterprofil på I-programmet.",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    }
+  ],
+  "sections": [
+    {
+      "title": "Examenskrav",
+      "nodes": [
+        {
+          "type": "paragraph",
+          "text": "För att uppfylla krav för civilingenjörsexamen i industriell ekonomi, 300 hp, ska studenten, med godkänt resultat, ha fullgjort:"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "Samtliga obligatoriska kurser från programplanen."
+            },
+            {
+              "text": "Minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser från programplanen."
+            },
+            {
+              "text": "Teknisk inriktning om minst 70 hp. Däri ska ingå:",
+              "subitems": [
+                {
+                  "text": "kandidatprojekt på G2-nivå omfattande minst 15 hp"
+                }
+              ]
+            },
+            {
+              "text": "Minst 90 hp på A-nivå. Däri ska ingå:",
+              "subitems": [
+                {
+                  "text": "kurser om minst 30 hp på avancerad nivå inom huvudområde Industriell ekonomi"
+                },
+                {
+                  "text": "kurser om minst 30 hp på avancerad nivå inom vald masterprofil"
+                },
+                {
+                  "text": "examensarbete på 30 hp på avancerad nivå inom vald masterprofil"
+                }
+              ]
+            },
+            {
+              "text": "Valbara kurser från programplanen så att kravet på minst 300 hp uppnås varav högst 12 hp språk/kultur."
+            },
+            {
+              "text": "Examensarbete omfattande 30 hp på A-nivå eller motsvarande examinerat vid Tekniska högskolan vid Linköpings universitet."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

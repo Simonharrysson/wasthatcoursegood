@@ -1,0 +1,23 @@
+Examenskrav
+För att uppfylla krav för civilingenjörsexamen i teknisk biologi, 300 hp, skall studenten ha fullgjort:
+- kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser kompletterat med valbara kurser ur programplanen (inklusive kandidatprojekt och examensarbete) så att 300 hp uppnås.
+- I de obligatoriska kurserna ingår att välja en extra kurs i matematik ur utbudet markerade o/v i programplanen.
+- I de obligatoriska kurserna ingår även att välja en kurs i affärsmässighet och industriella perspektiv ur utbudet markerade o/v i programplanen.
+- kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:
+- kurser om minst 30 hp på avancerad nivå inom huvudområdet
+- examensarbete på 30 hp på avancerad nivå inom huvudområdet
+- följt programplanen för en masterprofil alternativt följt en godkänd individuell masterprofil.
+- kraven för godkänt kandidatprojekt
+- minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet.
+- kraven för godkänt examensarbete examinerat vid tekniska fakulteten vid Linköpings universitet.
+När kraven för civilingenjörsexamen i teknisk biologi är uppfyllda är även kraven för teknologie masterexamen inom relevant huvudområde uppfyllda och därmed utfärdas två examina.
+Uppfylls kraven för en profil anges detta i examensbeviset.
+Kurser som överlappar varandra innehållsmässigt får ej ingå i examen samtidigt. Om kurser delvis överlappar varandra kan del av kurs få räknas in. Beslut i dessa fall tas av programnämnden.
+För studier inom tekniska fakultetens utbytesprogram görs en helhetsbedömning att motsvarande nivå uppnåtts. Detta innebär inga specifika kurskrav, men kurserna skall läsas i linje med programmets inriktning.
+Särskilda kurskrav för individuell profil
+I en individuell profil skall följande programobligatoriska kurser ingå:
+- Projektkurs TFTB52 eller motsvarande, minst 6 hp
+- TAMS41 Statistisk modellering med regressionsmetoder
+- En ytterligare kurs i matematik/tillämpning av matematik ur utbudet markerade o/v i programplanen, eller motsvarande, minst 6 hp
+- En kurs i affärsmässighet och industriella perspektiv ur utbudet markerade o/v i programplanen, eller motsvarande, minst 6 hp
+I övrigt gäller examenskraven för programmet.

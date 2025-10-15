@@ -1,0 +1,228 @@
+{
+  "program_code": "6CDDD",
+  "source_url": "https://studieinfo.liu.se/program/6cddd",
+  "scraped_at": "2025-10-15T21:10:15.094689+00:00",
+  "summary": {
+    "req_profile_hp": null,
+    "req_advanced_hp": 90,
+    "req_courses": [
+      "TANA21",
+      "TANA24"
+    ],
+    "notes": [
+      "För att uppfylla krav för civilingenjörsexamen i datateknik, 300 hp, skall studenten, med godkänt resultat ha fullgjort:",
+      "samtliga obligatoriska kurser ur programplanen",
+      "en masterprofil med tillhörande obligatoriska och valbara kurser",
+      "valbara kurser ur programplanen så att 300 hp uppnås. Andra kurser kan, efter särskilt beslut av programnämnden, inräknas.",
+      "kursfordringar om minst 90 hp på avancerad nivå. Där ska ingå:",
+      "kurser om minst 30 hp på avancerad nivå inom huvudområdet för masterexamen.",
+      "examensarbete på 30 hp på avancerad nivå inom huvudområdet för masterexamen.",
+      "examensarbete på 30 hp på avancerad nivå examinerat på Tekniska högskolan vid Linköpings universitet.",
+      "minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls via obligatoriska kurser på programmet.",
+      "För studier inom Tekniska högskolans utbytesprogram görs en helhetsbedömning så att motsvarande nivå uppnåtts. Det innebär inga specifika kurskrav, kurserna skall läsas i linje med programmets inriktning.",
+      "Kurser som överlappar varandra innehållsmässigt får inte ingå i examen samtidigt. Om kurser delvis överlappar varandra kan del av kurs få räknas in. Kurser lästa utanför programmet kan få räknas som valbar kurs. Beslut i båda dessa fall görs av programnämnden.",
+      "Maximalt kan 30 hp av kurser som inte är klassade som teknik, naturvetenskap eller medicin räknas med i examen.",
+      "Särskilda kurskrav",
+      "Minst en av följande kurser vara avklarad med godkänt resultat:",
+      "TANA21 Beräkningsmatematik",
+      "TANA24 Beräkningsmatematik för datateknik"
+    ]
+  },
+  "profiles_overview": [
+    "De ämnesfördjupande profilerna påbörjas termin 7 och innehåller vanligen flera kurser att välja bland. Varje profil har ett regelverk som bestämmer hur profilkurser kan väljas.",
+    "Examensbeviset anger namnet på uppfylld profil som inriktning.",
+    "Profiler kan med tiden variera och aktuella profiler fastställs inför termin 7 i programplanen. Huvudområdet för profilen beror på vilket val av valbara kurser som gjorts inom profilen. Tillåtna huvudområden för programmet, se avsnitt Examenskrav.",
+    "Profiler och regelverk",
+    "Individuell masterprofil i samband med utlandsstudier kan upprättas i samråd med utbildningsledaren."
+  ],
+  "profiles": [
+    {
+      "profile_name": "AI och maskininlärning",
+      "req_profile_hp": 36,
+      "req_advanced_hp": 30,
+      "req_courses": [],
+      "notes": [
+        "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
+      ]
+    },
+    {
+      "profile_name": "Autonoma system",
+      "req_profile_hp": 36,
+      "req_advanced_hp": 30,
+      "req_courses": [],
+      "notes": [
+        "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
+      ]
+    },
+    {
+      "profile_name": "Datorseende och signalanalys",
+      "req_profile_hp": 36,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": [
+        "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå"
+      ]
+    },
+    {
+      "profile_name": "Datorsystem",
+      "req_profile_hp": 48,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": [
+        "Obligatoriska och valbara kurser i profilen, minst 48 hp ska ingå"
+      ]
+    },
+    {
+      "profile_name": "Elektronik",
+      "req_profile_hp": 36,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": [
+        "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå"
+      ]
+    },
+    {
+      "profile_name": "Industriell ekonomi",
+      "req_profile_hp": null,
+      "req_advanced_hp": 30,
+      "req_courses": [],
+      "notes": [
+        "Obligatoriska kurser i profilen, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
+      ]
+    },
+    {
+      "profile_name": "Medicinsk informatik",
+      "req_profile_hp": 36,
+      "req_advanced_hp": 30,
+      "req_courses": [],
+      "notes": [
+        "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
+      ]
+    },
+    {
+      "profile_name": "Programmering och algoritmer",
+      "req_profile_hp": 42,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TDDD20",
+        "TDDE34",
+        "TDDD14",
+        "TDDD08",
+        "TATA64"
+      ],
+      "notes": [
+        "Obligatoriska och valbara kurser i profilen, minst 42 hp varav 30 hp på avancerad nivå.",
+        "Därav minst två av TATA64, TDDD08, TDDD14, TDDD20, TDDE34"
+      ]
+    },
+    {
+      "profile_name": "Spelprogrammering",
+      "req_profile_hp": 36,
+      "req_advanced_hp": 30,
+      "req_courses": [],
+      "notes": [
+        "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
+      ]
+    },
+    {
+      "profile_name": "Storskalig mjukvaruutveckling",
+      "req_profile_hp": 36,
+      "req_advanced_hp": 30,
+      "req_courses": [],
+      "notes": [
+        "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
+      ]
+    },
+    {
+      "profile_name": "System on chip",
+      "req_profile_hp": 36,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": [
+        "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå."
+      ]
+    },
+    {
+      "profile_name": "Säkra system",
+      "req_profile_hp": 36,
+      "req_advanced_hp": 30,
+      "req_courses": [],
+      "notes": [
+        "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Examenskrav",
+      "nodes": [
+        {
+          "type": "paragraph",
+          "text": "För att uppfylla krav för civilingenjörsexamen i datateknik, 300 hp, skall studenten, med godkänt resultat ha fullgjort:"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "samtliga obligatoriska kurser ur programplanen"
+            },
+            {
+              "text": "en masterprofil med tillhörande obligatoriska och valbara kurser"
+            },
+            {
+              "text": "valbara kurser ur programplanen så att 300 hp uppnås. Andra kurser kan, efter särskilt beslut av programnämnden, inräknas."
+            },
+            {
+              "text": "kursfordringar om minst 90 hp på avancerad nivå. Där ska ingå:",
+              "subitems": [
+                {
+                  "text": "kurser om minst 30 hp på avancerad nivå inom huvudområdet för masterexamen."
+                },
+                {
+                  "text": "examensarbete på 30 hp på avancerad nivå inom huvudområdet för masterexamen."
+                }
+              ]
+            },
+            {
+              "text": "examensarbete på 30 hp på avancerad nivå examinerat på Tekniska högskolan vid Linköpings universitet."
+            },
+            {
+              "text": "minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls via obligatoriska kurser på programmet."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "För studier inom Tekniska högskolans utbytesprogram görs en helhetsbedömning så att motsvarande nivå uppnåtts. Det innebär inga specifika kurskrav, kurserna skall läsas i linje med programmets inriktning."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurser som överlappar varandra innehållsmässigt får inte ingå i examen samtidigt. Om kurser delvis överlappar varandra kan del av kurs få räknas in. Kurser lästa utanför programmet kan få räknas som valbar kurs. Beslut i båda dessa fall görs av programnämnden."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maximalt kan 30 hp av kurser som inte är klassade som teknik, naturvetenskap eller medicin räknas med i examen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Särskilda kurskrav"
+        },
+        {
+          "type": "paragraph",
+          "text": "Minst en av följande kurser vara avklarad med godkänt resultat:"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "TANA21 Beräkningsmatematik"
+            },
+            {
+              "text": "TANA24 Beräkningsmatematik för datateknik"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

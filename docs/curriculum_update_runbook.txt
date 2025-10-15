@@ -1,0 +1,63 @@
+Curriculum Update Runbook
+=========================
+
+1. Scrape latest programme data
+   - Command: `python3 src/automation/courseDataScraper.py`
+   - Output: refreshed `data/*_term7_down.txt` source dumps.
+   - Notes:
+     * Scraper expects LiU curriculum pages to remain structured around “Termin …” sections.
+     * Uses requests + BeautifulSoup (see `src/automation/courseDataScraper.py:1`); update selectors if the HTML changes.
+     * Adjust `STOP_ID` or programme code list inside the script if new programmes are added.
+
+2. Regenerate structured JSON payloads
+   - Command: `python3 src/automation/cleanup_program_data.py`
+   - Output: cleaned per-program JSON in `data/clean/` plus `all_programs.json`.
+   - Notes:
+     * Parser filters obvious noise (e.g., “eller … ska ingå …”) and enforces credit/level sanity checks (`cleanup_program_data.py:12-291`).
+     * If a new term naming convention appears, tweak `DEFAULT_START_MARKER` and token logic.
+     * Keep an eye on `LEVEL_RE` / `ECV_TOKEN_RE`; expand them if LiU introduces new level codes or ECV flags.
+
+3. Review changes before upload
+   - Command: `git diff data/ data/clean/`
+   - Goal: spot parsing anomalies or unexpected course edits.
+   - Checklist:
+     * Look for bizarre `swedish_name` strings (e.g., sentences starting with “eller …”).
+     * Verify credits/levels look plausible; the script drops anything >45 credits but manual sanity checks help.
+     * If something seems off, fix the parser or manually patch the offending source file before proceeding.
+
+4. Push updates to Supabase
+   - Command: `python3 src/automation/upload_program_data.py --url <SUPABASE_URL> --key <SUPABASE_KEY>`
+   - Effect: deletes and reinserts rows in `program_master_courses` for each program.
+   - Notes:
+     * The script wipes each programme prior to insert, so partial failures leave that programme empty—rerun once issues are fixed.
+     * API key can be passed via env vars (`SUPABASE_URL`, `SUPABASE_KEY`, etc.) or CLI args.
+     * Uses anon/service key; for production consider rotating to a service-role key stored securely.
+
+5. Verify Supabase counts
+   - Command sample:
+     ```
+     python3 - <<'PY'
+     from urllib import request, parse
+     url = "<SUPABASE_URL>/rest/v1/program_master_courses"
+     key = "<SUPABASE_KEY>"
+     programs = [...]
+     for code in programs:
+         params = parse.urlencode({'select': 'course_code','program_code': f'eq.{code}'})
+         req = request.Request(f"{url}?{params}")
+         req.add_header('apikey', key)
+         req.add_header('Authorization', f'Bearer {key}')
+         req.add_header('Prefer', 'count=exact')
+         req.add_header('Range', '0-0')
+         with request.urlopen(req) as resp:
+             print(code, resp.headers['Content-Range'])
+     PY
+     ```
+   - Confirm each program’s row total matches the corresponding JSON length.
+   - Optionally spot-check a few rows via Supabase SQL editor or REST GET queries.
+
+6. Post-deploy hygiene
+   - Commit updated `data/` and `data/clean/` files (or stash them if you treat them as generated artefacts).
+   - Consider tagging the repo with the academic year / term for traceability.
+   - Notify stakeholders of updated curricula if downstream systems rely on this dataset.
+
+Keep this file updated if the pipeline changes.***

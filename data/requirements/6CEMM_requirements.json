@@ -1,0 +1,61 @@
+{
+  "program_code": "6CEMM",
+  "source_url": "https://studieinfo.liu.se/program/6cemm",
+  "scraped_at": "2025-10-15T21:10:16.950354+00:00",
+  "summary": {
+    "req_profile_hp": 60,
+    "req_advanced_hp": 90,
+    "req_courses": [],
+    "notes": [
+      "För att uppfylla krav för civilingenjörsexamen i energi-miljö-management, 300 hp, skall studenten ha fullgjort:",
+      "kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser samt valfria kurser ur programplanen inklusive examensarbete så att 300 hp uppnås.",
+      "specialisering om minst 60 hp inom samma masterprofil (inkl. projektkurs)",
+      "kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:",
+      "kurser om minst 30 hp på avancerad nivå inom huvudområdet",
+      "examensarbete på 30 hp på avancerad nivå inom huvudområdet",
+      "kraven för godkänt examensarbete examinerat vid Tekniska högskolan vid Linköpings universitet.",
+      "minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet."
+    ]
+  },
+  "profiles_overview": [],
+  "profiles": [],
+  "sections": [
+    {
+      "title": "Examenskrav",
+      "nodes": [
+        {
+          "type": "paragraph",
+          "text": "För att uppfylla krav för civilingenjörsexamen i energi-miljö-management, 300 hp, skall studenten ha fullgjort:"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser samt valfria kurser ur programplanen inklusive examensarbete så att 300 hp uppnås."
+            },
+            {
+              "text": "specialisering om minst 60 hp inom samma masterprofil (inkl. projektkurs)"
+            },
+            {
+              "text": "kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:",
+              "subitems": [
+                {
+                  "text": "kurser om minst 30 hp på avancerad nivå inom huvudområdet"
+                },
+                {
+                  "text": "examensarbete på 30 hp på avancerad nivå inom huvudområdet"
+                }
+              ]
+            },
+            {
+              "text": "kraven för godkänt examensarbete examinerat vid Tekniska högskolan vid Linköpings universitet."
+            },
+            {
+              "text": "minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

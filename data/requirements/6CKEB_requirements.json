@@ -1,0 +1,171 @@
+{
+  "program_code": "6CKEB",
+  "source_url": "https://studieinfo.liu.se/program/6ckeb",
+  "scraped_at": "2025-10-15T21:10:19.045316+00:00",
+  "summary": {
+    "req_profile_hp": null,
+    "req_advanced_hp": 90,
+    "req_courses": [
+      "TFTB52",
+      "TFKE66",
+      "TAMS41"
+    ],
+    "notes": [
+      "För att uppfylla krav för civilingenjörsexamen i kemisk biologi, 300 hp, skall studenten ha fullgjort:",
+      "kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser kompletterat med valbara kurser ur programplanen (inklusive kandidatprojekt och examensarbete) så att 300 hp uppnås.",
+      "i de obligatoriska kurserna ingår att välja en extra kurs i matematik ur utbudet markerade o/v i programplanen.",
+      "i de obligatoriska kurserna ingår även att välja en kurs i affärsmässighet och industriella perspektiv ur utbudet markerade o/v i programplanen.",
+      "kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:",
+      "kurser om minst 30 hp på avancerad nivå inom huvudområdet",
+      "examensarbete på 30 hp på avancerad nivå inom huvudområdet",
+      "följt programplanen för en masterprofil alternativt följt en godkänd individuell masterprofil.",
+      "kraven för godkänt kandidatprojekt",
+      "minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet.",
+      "kraven för godkänt examensarbete examinerat vid tekniska fakulteten vid Linköpings universitet.",
+      "När kraven för civilingenjörsexamen i kemisk biologi är uppfyllda är även kraven för teknologie masterexamen inom relevant huvudområde uppfyllda och därmed utfärdas två examina.",
+      "Uppfylls kraven för en profil anges detta i examensbeviset.",
+      "Kurser som överlappar varandra innehållsmässigt får ej ingå i examen samtidigt. Om kurser delvis överlappar varandra kan del av kurs få räknas in. Beslut av dessa fall görs av programnämnden.",
+      "För studier inom tekniska fakultetens utbytesprogram görs en helhetsbedömning att motsvarande nivå uppnåtts. Detta innebär inga specifika kurskrav, men kurserna skall läsas i linje med programmets inriktning.",
+      "Särskilda kurskrav för individuell profil",
+      "I en individuell profil skall följande programobligatoriska kurser ingå:",
+      "Projektkurs TFKE66/TFTB52 eller motsvarande, minst 6 hp",
+      "TAMS41 Statistisk modellering med regressionsmetoder",
+      "En ytterligare kurs i matematik/tillämpning av matematik ur utbudet markerade o/v i programplanen, eller motsvarande, minst 6 hp",
+      "En kurs i affärsmässighet och industriella perspektiv ur utbudet markerade o/v i programplanen, eller motsvarande, minst 6 hp",
+      "I övrigt gäller examenskraven för programmet."
+    ]
+  },
+  "profiles_overview": [
+    "På programmet kan följande masterprofiler väljas:",
+    "Profilerna utgörs av ett antal obligatoriska och valbara kurser om totalt 120 hp, inklusive examensarbetet.",
+    "Inom vald profil ska ytterligare en kurs i matematik/tillämpning av matematik omfattande minst 6 hp inkluderas. Förslag på lämpliga kurser är TANA21, TAOP88, TSRT92, TATM38, TAMS81 och TBMT42, och anges med o/v i programplanen. Även annan matematikkurs kan väljas efter beslut av programnämnden.",
+    "Inom vald profil ska dessutom en kurs som ger affärsmässiga och industriella perspektiv omfattande minst 6 hp inkluderas. Dessa kurser anges med o/v i programplanen. Även annan kurs inom detta område kan väljas efter beslut av programnämnden.",
+    "Varje profil innehåller en ämnesspecifik projektkurs på avancerad nivå. Inriktningen avslutas med examensarbete omfattande 30 hp. Profilen anges i examensbeviset för civilingenjörsexamen.",
+    "Det finns även möjlighet att läsa kurser utifrån en individuell masterprofil. En individuell masterprofil upprättas i samråd med studievägledningen och beslut fattas av programnämnd efter ansökan. Observera att en individuell masterprofil ska ha en annorlunda inriktning än de ordinarie profilerna. Individuell masterprofil i samband med utlandsstudier upprättas i samråd med utbildningsledaren."
+  ],
+  "profiles": [
+    {
+      "profile_name": "Protein Science and Technology / Protein Science and Technology",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "Industriella bioprocesser / Industrial Bioprocesses",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "För profilen Protein Science and Technology ska en av följande kurser väljas: TEAE01, TMQU46, TMQU03, TEIO94, TEIO29, TPPE82.",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    },
+    {
+      "profile_name": "För profilen Industriella bioprocesser ska en av följande kurser väljas: TEAE01, TEIO94, TEIO29, TPPE82, TEIO90, TMQU12, TMQU31.",
+      "req_profile_hp": null,
+      "req_advanced_hp": null,
+      "req_courses": [],
+      "notes": []
+    }
+  ],
+  "sections": [
+    {
+      "title": "Examenskrav",
+      "nodes": [
+        {
+          "type": "paragraph",
+          "text": "För att uppfylla krav för civilingenjörsexamen i kemisk biologi, 300 hp, skall studenten ha fullgjort:"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser kompletterat med valbara kurser ur programplanen (inklusive kandidatprojekt och examensarbete) så att 300 hp uppnås.",
+              "subitems": [
+                {
+                  "text": "i de obligatoriska kurserna ingår att välja en extra kurs i matematik ur utbudet markerade o/v i programplanen."
+                },
+                {
+                  "text": "i de obligatoriska kurserna ingår även att välja en kurs i affärsmässighet och industriella perspektiv ur utbudet markerade o/v i programplanen."
+                }
+              ]
+            },
+            {
+              "text": "kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:",
+              "subitems": [
+                {
+                  "text": "kurser om minst 30 hp på avancerad nivå inom huvudområdet"
+                },
+                {
+                  "text": "examensarbete på 30 hp på avancerad nivå inom huvudområdet"
+                }
+              ]
+            },
+            {
+              "text": "följt programplanen för en masterprofil alternativt följt en godkänd individuell masterprofil."
+            },
+            {
+              "text": "kraven för godkänt kandidatprojekt"
+            },
+            {
+              "text": "minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet."
+            },
+            {
+              "text": "kraven för godkänt examensarbete examinerat vid tekniska fakulteten vid Linköpings universitet."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "När kraven för civilingenjörsexamen i kemisk biologi är uppfyllda är även kraven för teknologie masterexamen inom relevant huvudområde uppfyllda och därmed utfärdas två examina."
+        },
+        {
+          "type": "paragraph",
+          "text": "Uppfylls kraven för en profil anges detta i examensbeviset."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurser som överlappar varandra innehållsmässigt får ej ingå i examen samtidigt. Om kurser delvis överlappar varandra kan del av kurs få räknas in. Beslut av dessa fall görs av programnämnden."
+        },
+        {
+          "type": "paragraph",
+          "text": "För studier inom tekniska fakultetens utbytesprogram görs en helhetsbedömning att motsvarande nivå uppnåtts. Detta innebär inga specifika kurskrav, men kurserna skall läsas i linje med programmets inriktning."
+        },
+        {
+          "type": "subheading",
+          "text": "Särskilda kurskrav för individuell profil"
+        },
+        {
+          "type": "paragraph",
+          "text": "I en individuell profil skall följande programobligatoriska kurser ingå:"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "Projektkurs TFKE66/TFTB52 eller motsvarande, minst 6 hp"
+            },
+            {
+              "text": "TAMS41 Statistisk modellering med regressionsmetoder"
+            },
+            {
+              "text": "En ytterligare kurs i matematik/tillämpning av matematik ur utbudet markerade o/v i programplanen, eller motsvarande, minst 6 hp"
+            },
+            {
+              "text": "En kurs i affärsmässighet och industriella perspektiv ur utbudet markerade o/v i programplanen, eller motsvarande, minst 6 hp"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "I övrigt gäller examenskraven för programmet."
+        }
+      ]
+    }
+  ]
+}
