@@ -165,7 +165,7 @@ export default function PlanningTool() {
 
     return (
         <div className="bg-slate-50 min-h-screen">
-            <section className="mx-auto max-w-6xl px-4 py-8">
+            <section className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
                 <div className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
                     <h2 className="text-xl font-semibold text-slate-800">Börja med att berätta om din väg</h2>
                     <p className="mt-2 text-sm text-slate-600">
@@ -199,16 +199,18 @@ export default function PlanningTool() {
             ) : (
                 <>
                     <div className={stickyHeaderClass}>
-                        <div className="mx-auto max-w-6xl px-4 py-4">
-                            <div className="flex flex-wrap items-center justify-between gap-3">
+                        <div className="mx-auto max-w-6xl px-4 py-4 sm:px-6">
+                            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                                 <h1 className="text-2xl font-bold">
                                     Planner för {profileName || "Masterprofil saknas"} ({programLabel})
                                 </h1>
-                                <StickyHeaderToggle checked={stickyHeader} onChange={setStickyHeader} />
+                                <div className="sm:ml-auto">
+                                    <StickyHeaderToggle checked={stickyHeader} onChange={setStickyHeader} />
+                                </div>
                             </div>
 
-                            <div className="mt-3 flex flex-col sm:flex-row gap-4 ">
-                                <div className="flex-1">
+                            <div className="mt-3 flex flex-col gap-4 lg:flex-row">
+                                <div className="flex-1 min-w-0">
 
                                     <RequirementsPanel
                                         summaries={requirementSummaries}
@@ -216,7 +218,7 @@ export default function PlanningTool() {
                                         error={requirementsError}
                                     />
                                 </div>
-                                <div className="flex-1">
+                                <div className="flex-1 min-w-0">
 
                                     <PlannedCoursesPanel
                                         courses={plannedCourses}
@@ -229,7 +231,7 @@ export default function PlanningTool() {
                         </div>
                     </div>
 
-                    <main className="mx-auto max-w-6xl px-4 py-8">
+                    <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
                         <section>
                             <div className="mb-4 flex items-center justify-between">
                                 <h3 className="text-lg font-semibold text-slate-700">Kurser</h3>

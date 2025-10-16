@@ -60,12 +60,12 @@ export default function InputHandler() {
     }
 
     return (
-        <div className="">
+        <div className="w-full">
 
             {/* Content */}
-            <main className="container w-xl mb-10">
+            <main className="mx-auto mb-10 w-full max-w-xl px-4 sm:mx-0 sm:px-0">
                 <h1 className="text-2xl mb-2 font-bold">Ange recension</h1>
-                <div className="rounded-xl mx-auto border border-slate-200 bg-white shadow-sm">
+                <div className="mx-auto rounded-xl border border-slate-200 bg-white shadow-sm overflow-hidden">
 
                     <form onSubmit={handleSubmit} className="px-5 py-5 space-y-5">
                         {errorMsg && (

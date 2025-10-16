@@ -11,13 +11,13 @@ export function ProfileSelector({ value, options, loading, disabled, onChange }:
     const placeholder = loading ? "Laddar..." : disabled ? "Välj program först" : "Välj masterprofil";
 
     return (
-        <label className="flex flex-col gap-2 text-sm text-slate-700">
+        <label className="flex w-full min-w-0 flex-col gap-2 text-sm text-slate-700">
             <span className="font-medium">Vilken masterprofil vill du läsa?</span>
             <select
                 value={value}
                 onChange={(event) => onChange(event.target.value)}
                 disabled={isDisabled}
-                className="rounded-md border border-slate-300 px-3 py-2 text-sm text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-200"
+                className="w-full rounded-md border border-slate-300 px-3 py-2 text-sm text-slate-900 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-200"
             >
                 <option value="">{placeholder}</option>
                 {options.map((name) => (

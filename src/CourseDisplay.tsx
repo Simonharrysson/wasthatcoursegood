@@ -35,22 +35,22 @@ export default function CourseDisplay() {
     }, [filteredCodes, setActiveCourse]);
 
     return (
-        <section className="w-xl mb-10">
+        <section className="mx-auto mb-10 w-full max-w-3xl px-4 sm:mx-0 sm:px-0">
             {/* Filter + Pills */}
             <h1 className="text-2xl mb-2 font-bold">Kursrecensioner</h1>
-            <div className="rounded-xl border border-slate-200 bg-white shadow-sm">
+            <div className="rounded-xl border border-slate-200 bg-white shadow-sm overflow-hidden">
                 <div className="border-b border-slate-200 px-5 py-4">
-                    <div className="flex items-end justify-between gap-3">
-                        <div>
+                    <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+                        <div className="space-y-1">
                             <h2 className="text-lg font-semibold text-slate-900">Välj kurs</h2>
-                            <p className="mt-1 text-xs text-slate-500">
+                            <p className="text-xs text-slate-500">
                                 {query
                                     ? `Visar ${filteredCodes.length} av ${courseCodes.length}`
                                     : "Filtrera och klicka på en kurskod för att se recensioner."}
                             </p>
                         </div>
 
-                        <div className="w-64">
+                        <div className="w-full sm:w-64">
                             <label htmlFor="courseFilter" className="sr-only">
                                 Filtrera kurser
                             </label>
@@ -109,16 +109,16 @@ export default function CourseDisplay() {
             </div>
 
             {/* Reviews */}
-            <div className="rounded-xl border border-slate-200 bg-white shadow-sm">
+            <div className="rounded-xl border border-slate-200 bg-white shadow-sm overflow-hidden">
                 <div className="border-b border-slate-200 px-5 py-4">
-                    <div className="flex items-center gap-3">
+                    <div className="flex flex-wrap items-center gap-3">
                         <h3 className="text-lg font-semibold text-slate-900">
                             {selectedCode ? `Recensioner för ${selectedCode}` : "Recensioner"}
                         </h3>
                         {selectedCode && (
                             <button
                                 onClick={refreshSelected}
-                                className="ml-auto inline-flex items-center justify-center rounded-md border border-slate-300 px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50"
+                                className="inline-flex items-center justify-center rounded-md border border-slate-300 px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 sm:ml-auto"
                             >
                                 Uppdatera
                             </button>
@@ -158,7 +158,7 @@ export default function CourseDisplay() {
 
                                     <p className="mt-2 text-slate-900">{r.review}</p>
 
-                                    <div className="mt-3 flex items-center gap-3">
+                                    <div className="mt-3 flex flex-wrap items-center gap-3">
                                         <button
                                             onClick={() => vote(r.id, 1)}
                                             className="inline-flex items-center gap-1 rounded-md border border-slate-300 px-2.5 py-1.5 text-sm text-slate-800 hover:bg-slate-50"
@@ -182,7 +182,7 @@ export default function CourseDisplay() {
 
                                         <button
                                             onClick={() => report(r.id)}
-                                            className="ml-auto text-sm text-red-700 hover:underline"
+                                            className="text-sm text-red-700 hover:underline sm:ml-auto"
                                         >
                                             Rapportera
                                         </button>

@@ -65,7 +65,7 @@ export function RequirementsPanel({ summaries, loading, error }: RequirementsPan
                                 key={summary.id}
                                 className="rounded-md border border-slate-200 bg-white px-3 py-3 text-sm"
                             >
-                                <div className="flex items-center justify-between">
+                                <div className="flex min-w-0 items-center justify-between gap-2">
                                     <p className="font-semibold text-slate-700">
                                         {summary.profileLabel || "Krav"}
                                     </p>

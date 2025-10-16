@@ -23,18 +23,20 @@ export function PlannedCoursesPanel({ courses, onRemove }: PlannedCoursesPanelPr
                             const title = course.englishName ?? course.swedishName ?? "Okänd titel";
                             const termInfo = [course.term, course.period].filter(Boolean).join(" • ");
                             return (
-                                <li key={`${code}-${index}`} className="flex items-center gap-2">
-                                    <span className="inline-flex min-w-8 shrink-0 items-center justify-center rounded bg-slate-100 px-2 py-2 text-xs text-slate-600">
+                                <li key={`${code}-${index}`} className="flex min-w-0 items-center gap-2">
+                                    <span className="inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded bg-slate-100 px-2 text-xs text-slate-600">
                                         {index + 1}
                                     </span>
                                     <span className="font-mono">{displayCode}</span>
                                     <span className="text-slate-500">–</span>
-                                    <span className="truncate">{title}</span>
+                                    <span className="flex-1 truncate text-slate-700">{title}</span>
                                     {termInfo ? (
-                                        <span className="ml-2 text-[11px] text-slate-500">{termInfo}</span>
+                                        <span className="ml-2 whitespace-nowrap text-[11px] text-slate-500">
+                                            {termInfo}
+                                        </span>
                                     ) : null}
                                     <button
-                                        className="ml-auto text-xs text-red-600 hover:underline"
+                                        className="ml-auto shrink-0 text-xs text-red-600 hover:underline"
                                         onClick={() => onRemove(code)}
                                     >
                                         Ta bort
