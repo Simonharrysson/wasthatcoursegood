@@ -27,7 +27,7 @@ const Home = () => {
                 </div>
             </header>
 
-            <div className="flex flex-col items-stretch gap-8 px-4 py-10 sm:flex-row sm:flex-wrap sm:justify-center sm:px-12">
+            <div className="flex flex-col gap-8 px-4 py-10 sm:flex-row sm:flex-wrap sm:justify-center sm:px-12 lg:gap-12">
 
                 <InputHandler />
 

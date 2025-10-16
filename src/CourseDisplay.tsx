@@ -35,7 +35,7 @@ export default function CourseDisplay() {
     }, [filteredCodes, setActiveCourse]);
 
     return (
-        <section className="mx-auto mb-10 w-full max-w-3xl px-4 sm:mx-0 sm:px-0">
+        <section className="mx-auto mb-10 w-full sm:mx-0 sm:w-[36rem] lg:w-[46rem] sm:px-0">
             {/* Filter + Pills */}
             <h1 className="text-2xl mb-2 font-bold">Kursrecensioner</h1>
             <div className="rounded-xl border border-slate-200 bg-white shadow-sm overflow-hidden">

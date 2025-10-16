@@ -60,10 +60,10 @@ export default function InputHandler() {
     }
 
     return (
-        <div className="w-full">
+        <div className="w-full sm:max-w-sm lg:max-w-md">
 
             {/* Content */}
-            <main className="mx-auto mb-10 w-full max-w-xl px-4 sm:mx-0 sm:px-0">
+            <main className="mx-auto mb-10 w-full sm:mx-0 sm:w-[26rem] lg:w-[30rem] sm:px-0">
                 <h1 className="text-2xl mb-2 font-bold">Ange recension</h1>
                 <div className="mx-auto rounded-xl border border-slate-200 bg-white shadow-sm overflow-hidden">
 

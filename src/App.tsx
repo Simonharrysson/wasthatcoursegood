@@ -2,11 +2,12 @@ import { Route, Routes } from "react-router-dom";
 import PlanningTool from "./PlanningTool";
 import Home from "./Home";
 import Layout from "./Layout";
-
+import { Analytics } from "@vercel/analytics/next"
 
 export default function App() {
   return (
     <>
+      <Analytics />
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<Home />} />
