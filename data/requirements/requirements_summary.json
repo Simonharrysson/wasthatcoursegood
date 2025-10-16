@@ -1,14 +1,14 @@
 {
-  "generated_at": "2025-10-15T21:10:25.570516+00:00",
+  "generated_at": "2025-10-16T20:41:41.162308+00:00",
   "programs": [
     {
       "program_code": "6CITE",
       "summary": {
-        "req_profile_hp": null,
+        "req_profile_hp": 30,
         "req_advanced_hp": 90,
         "req_courses": [
-          "TFYB12",
-          "TFYA87"
+          "TFYA87",
+          "TFYB12"
         ],
         "notes": [
           "För att uppfylla civilingenjörsexamen i informationsteknologi, 300 hp, skall studenten, med godkänt resultat, ha fullgjort:",
@@ -33,7 +33,12 @@
           "profile_name": "AI och maskininlärning",
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDC17",
+            "TDDE01",
+            "TDDE19",
+            "TGTU99"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå."
           ]
@@ -41,17 +46,29 @@
         {
           "profile_name": "Datorsystem",
           "req_profile_hp": 48,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TDDE21"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 48 hp ska ingå."
           ]
         },
         {
           "profile_name": "Industriell ekonomi",
-          "req_profile_hp": null,
+          "req_profile_hp": 30,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDC34",
+            "TDDE02",
+            "TDEI74",
+            "TEAE01",
+            "TEIM11",
+            "TEIO06",
+            "TEIO13",
+            "TEIO32",
+            "TEIO90"
+          ],
           "notes": [
             "Obligatoriska kurser i profilen, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
           ]
@@ -60,7 +77,10 @@
           "profile_name": "Medicinsk informatik",
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TBME04",
+            "TBMI19"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
           ]
@@ -70,11 +90,12 @@
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
           "req_courses": [
+            "TATA64",
+            "TDDD08",
+            "TDDD14",
             "TDDD20",
             "TDDE34",
-            "TDDD14",
-            "TDDD08",
-            "TATA64"
+            "TDDE52"
           ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå.",
@@ -85,7 +106,13 @@
           "profile_name": "Spelprogrammering",
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDD23",
+            "TDDD57",
+            "TSBB22",
+            "TSBK03",
+            "TSBK07"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå."
           ]
@@ -94,7 +121,9 @@
           "profile_name": "Storskalig mjukvaruutveckling",
           "req_profile_hp": 30,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDE52"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 30 hp på avancerad nivå."
           ]
@@ -103,7 +132,15 @@
           "profile_name": "Säkra system",
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDC90",
+            "TDDD89",
+            "TDDE21",
+            "TDDE62",
+            "TDDE63",
+            "TFYA87",
+            "TFYB12"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå."
           ]
@@ -114,11 +151,12 @@
     {
       "program_code": "6CDDD",
       "summary": {
-        "req_profile_hp": null,
+        "req_profile_hp": 30,
         "req_advanced_hp": 90,
         "req_courses": [
           "TANA21",
-          "TANA24"
+          "TANA24",
+          "TDDD89"
         ],
         "notes": [
           "För att uppfylla krav för civilingenjörsexamen i datateknik, 300 hp, skall studenten, med godkänt resultat ha fullgjort:",
@@ -144,7 +182,12 @@
           "profile_name": "AI och maskininlärning",
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDC17",
+            "TDDE01",
+            "TDDE19",
+            "TGTU99"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
           ]
@@ -153,7 +196,13 @@
           "profile_name": "Autonoma system",
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDC17",
+            "TDDE01",
+            "TSBB08",
+            "TSFS12",
+            "TSRT07"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
           ]
@@ -161,8 +210,12 @@
         {
           "profile_name": "Datorseende och signalanalys",
           "req_profile_hp": 36,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TSBB06",
+            "TSBB08",
+            "TSBB21"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå"
           ]
@@ -170,8 +223,10 @@
         {
           "profile_name": "Datorsystem",
           "req_profile_hp": 48,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TDDE21"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 48 hp ska ingå"
           ]
@@ -179,7 +234,7 @@
         {
           "profile_name": "Elektronik",
           "req_profile_hp": 36,
-          "req_advanced_hp": null,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå"
@@ -187,9 +242,19 @@
         },
         {
           "profile_name": "Industriell ekonomi",
-          "req_profile_hp": null,
+          "req_profile_hp": 30,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDC34",
+            "TDDE02",
+            "TDEI74",
+            "TEAE01",
+            "TEIM11",
+            "TEIO06",
+            "TEIO13",
+            "TEIO32",
+            "TEIO90"
+          ],
           "notes": [
             "Obligatoriska kurser i profilen, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
           ]
@@ -198,7 +263,10 @@
           "profile_name": "Medicinsk informatik",
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TBME04",
+            "TBMI19"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
           ]
@@ -208,11 +276,14 @@
           "req_profile_hp": 42,
           "req_advanced_hp": 30,
           "req_courses": [
-            "TDDD20",
-            "TDDE34",
-            "TDDD14",
+            "TATA64",
             "TDDD08",
-            "TATA64"
+            "TDDD14",
+            "TDDD20",
+            "TDDD37",
+            "TDDE34",
+            "TDDE52",
+            "TSIT02"
           ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 42 hp varav 30 hp på avancerad nivå.",
@@ -223,7 +294,13 @@
           "profile_name": "Spelprogrammering",
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDC73",
+            "TDDD23",
+            "TDDD57",
+            "TSBK03",
+            "TSBK07"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
           ]
@@ -232,7 +309,9 @@
           "profile_name": "Storskalig mjukvaruutveckling",
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDE52"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
           ]
@@ -240,7 +319,7 @@
         {
           "profile_name": "System on chip",
           "req_profile_hp": 36,
-          "req_advanced_hp": null,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå."
@@ -250,7 +329,16 @@
           "profile_name": "Säkra system",
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TANA21",
+            "TANA24",
+            "TDDC90",
+            "TDDD89",
+            "TDDE21",
+            "TDDE62",
+            "TDDE63",
+            "TSIT02"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå."
           ]
@@ -301,9 +389,13 @@
     {
       "program_code": "6CIII",
       "summary": {
-        "req_profile_hp": null,
-        "req_advanced_hp": 90,
-        "req_courses": [],
+        "req_profile_hp": 30,
+        "req_advanced_hp": 30,
+        "req_courses": [
+          "TETS27",
+          "TETS36",
+          "TETS57"
+        ],
         "notes": [
           "För att uppfylla krav för civilingenjörsexamen i industriell ekonomi, 300 hp, ska studenten, med godkänt resultat, ha fullgjort:",
           "Samtliga obligatoriska kurser från programplanen.",
@@ -321,22 +413,22 @@
       "profiles": [
         {
           "profile_name": "Digital affärsutveckling /Digital Business Development",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Finans /Finance/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Industriell marknadsföring /Industrial Marketing/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": [
             "Två av kurserna som markeras med o/v i programplanen för Industriell marknadsföring ska ingå i examen."
@@ -344,8 +436,8 @@
         },
         {
           "profile_name": "Kvalitets- och verksamhetsutveckling /Quality Technology and Management/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": [
             "En av kurserna som markeras med o/v i programplanen för Kvalitets- och verksamhetsutveckling ska ingå i examen."
@@ -353,8 +445,8 @@
         },
         {
           "profile_name": "Logistik och supply chain management /Logistics and Supply Chain Management/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": [
             "Två av kurserna som markeras med o/v i programplanen för Logistik och supply chain management ska ingå i examen."
@@ -362,57 +454,57 @@
         },
         {
           "profile_name": "Produktionsledning /Operations Management/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Projekt, innovation och entreprenörskap /Project, Innovation and Entrepreneurship/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Strategi och styrning /Strategic Management and Control/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Datateknik /Computer Science and Engineering/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Elektroteknik /Electrical Engineering/ - individuell masterprofil, kräver beslut av programnämnden",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Energi- och miljöteknik /Energy and Environmental Engineering/ - individuell masterprofil, kräver beslut av programnämnden",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Maskinteknik /Mechanical Engineering/ - individuell masterprofil, kräver beslut av programnämnden",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Tillämpad matematik /Applied Mathematics/ - masterprofilen Finansiell Matematik om minst 60 hp kurser på avancerad nivå + 30 hp examensarbete från civilingenjörsprogrammet i Teknisk fysik och elektroteknik, 6CYYY får ingå som masterprofil på I-programmet.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         }
@@ -422,12 +514,12 @@
     {
       "program_code": "6CKEB",
       "summary": {
-        "req_profile_hp": null,
+        "req_profile_hp": 30,
         "req_advanced_hp": 90,
         "req_courses": [
-          "TFTB52",
+          "TAMS41",
           "TFKE66",
-          "TAMS41"
+          "TFTB52"
         ],
         "notes": [
           "För att uppfylla krav för civilingenjörsexamen i kemisk biologi, 300 hp, skall studenten ha fullgjort:",
@@ -457,29 +549,73 @@
       "profiles": [
         {
           "profile_name": "Protein Science and Technology / Protein Science and Technology",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TAMS41",
+            "TAMS81",
+            "TANA21",
+            "TAOP88",
+            "TATM38",
+            "TBMT42",
+            "TEAE01",
+            "TEIO29",
+            "TEIO94",
+            "TFKE57",
+            "TFKE65",
+            "TFKE66",
+            "TFKE67",
+            "TFKE73",
+            "TFTB34",
+            "TFTB46",
+            "TMQU03",
+            "TMQU46",
+            "TPPE82",
+            "TSRT92"
+          ],
           "notes": []
         },
         {
           "profile_name": "Industriella bioprocesser / Industrial Bioprocesses",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TAMS41",
+            "TAMS81",
+            "TANA21",
+            "TAOP88",
+            "TATM38",
+            "TBMT42",
+            "TEAE01",
+            "TEIO29",
+            "TEIO90",
+            "TEIO94",
+            "TFKE70",
+            "TFKE72",
+            "TFTB50",
+            "TFTB51",
+            "TFTB52",
+            "TFTB53",
+            "TMPS36",
+            "TMQU12",
+            "TMQU31",
+            "TMQU46",
+            "TPPE82",
+            "TSRT92"
+          ],
           "notes": []
         },
         {
           "profile_name": "För profilen Protein Science and Technology ska en av följande kurser väljas: TEAE01, TMQU46, TMQU03, TEIO94, TEIO29, TPPE82.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "För profilen Industriella bioprocesser ska en av följande kurser väljas: TEAE01, TEIO94, TEIO29, TPPE82, TEIO90, TMQU12, TMQU31.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         }
@@ -489,19 +625,11 @@
     {
       "program_code": "6CMED",
       "summary": {
-        "req_profile_hp": null,
-        "req_advanced_hp": 90,
+        "req_profile_hp": 30,
+        "req_advanced_hp": 30,
         "req_courses": [
-          "TKMJ24",
-          "TKMJ15",
-          "TGTU94",
-          "TGTU84",
-          "TFYA85",
-          "TRTE21",
           "TEAE01",
-          "TEIO94",
-          "TBMI32",
-          "TEIO95"
+          "TKMJ24"
         ],
         "notes": [
           "För att uppfylla krav för civilingenjörsexamen i medicinsk teknik 300 hp, ska studenten med godkänt resultat, ha fullgjort:",
@@ -537,86 +665,170 @@
       "profiles": [
         {
           "profile_name": "En masterprofil består av obligatoriska och valbara kurser. Möjliga huvudområden är elektroteknik, medicinsk teknik eller teknisk fysik.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Masterprofilerna påbörjas termin 7.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Undantagsvis kan någon enstaka kurs efter beslut av programnämnden få bytas ut, se särskilda regler för masterprofilerna.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Examensbeviset anger namnet på masterprofilen som inriktning.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Medicinsk bildanalys och visualisering /Biomedical Image Analysis and Visualization/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TBMI02",
+            "TBMI26",
+            "TBMT01",
+            "TBMT59",
+            "TSBB22",
+            "TSBK07",
+            "TSDT14"
+          ],
           "notes": []
         },
         {
           "profile_name": "Medicintekniska modeller /Models in Biomedical Engineering/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TBME08",
+            "TBMI19",
+            "TBMT01",
+            "TBMT09",
+            "TBMT39",
+            "TBMT57",
+            "TEAE01",
+            "TEIO94",
+            "TFYA85",
+            "TGTU94",
+            "TKMJ15",
+            "TRTE21",
+            "TSDT14"
+          ],
           "notes": []
         },
         {
           "profile_name": "E-hälsa /eHealth/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TBME08",
+            "TBMI04",
+            "TBMI19",
+            "TBMI28",
+            "TBMI32",
+            "TBMT01",
+            "TDDC73",
+            "TDDD38",
+            "TDDD97",
+            "TSDT14"
+          ],
           "notes": []
         },
         {
           "profile_name": "Medicintekniska material /Biomedical Engineering Materials/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TBMT39",
+            "TFKE59",
+            "TFYA37",
+            "TFYA47",
+            "TFYB11",
+            "TFYB13",
+            "TFYM01",
+            "TFYM04"
+          ],
           "notes": []
         },
         {
           "profile_name": "Medicinsk bildanalys och visualisering",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TBMI02",
+            "TBMI26",
+            "TBMT01",
+            "TBMT59",
+            "TSBB22",
+            "TSBK07",
+            "TSDT14"
+          ],
           "notes": []
         },
         {
           "profile_name": "Medicintekniska modeller",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TBME08",
+            "TBMI19",
+            "TBMT01",
+            "TBMT09",
+            "TBMT39",
+            "TBMT57",
+            "TEAE01",
+            "TEIO94",
+            "TFYA85",
+            "TGTU94",
+            "TKMJ15",
+            "TRTE21",
+            "TSDT14"
+          ],
           "notes": []
         },
         {
           "profile_name": "E-hälsa",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TBME08",
+            "TBMI04",
+            "TBMI19",
+            "TBMI28",
+            "TBMI32",
+            "TBMT01",
+            "TDDC73",
+            "TDDD38",
+            "TDDD97",
+            "TSDT14"
+          ],
           "notes": []
         },
         {
           "profile_name": "Medicintekniska material",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TBMT39",
+            "TFKE59",
+            "TFYA37",
+            "TFYA47",
+            "TFYB11",
+            "TFYB13",
+            "TFYM01",
+            "TFYM04"
+          ],
           "notes": []
         }
       ],
@@ -625,7 +837,7 @@
     {
       "program_code": "6CMJU",
       "summary": {
-        "req_profile_hp": null,
+        "req_profile_hp": 30,
         "req_advanced_hp": 90,
         "req_courses": [
           "TAOP07",
@@ -656,16 +868,30 @@
           "profile_name": "AI och maskininlärning",
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDE01",
+            "TDDE19",
+            "TGTU99"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå."
           ]
         },
         {
           "profile_name": "Industriell ekonomi",
-          "req_profile_hp": null,
+          "req_profile_hp": 30,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDC34",
+            "TDDE02",
+            "TDEI74",
+            "TEAE01",
+            "TEIM11",
+            "TEIO06",
+            "TEIO13",
+            "TEIO32",
+            "TEIO90"
+          ],
           "notes": [
             "Obligatoriska kurser i profilen, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
           ]
@@ -674,7 +900,10 @@
           "profile_name": "Medicinsk informatik",
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TBME04",
+            "TBMI19"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
           ]
@@ -684,10 +913,12 @@
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
           "req_courses": [
-            "TDDD08",
             "TATA64",
+            "TDDD08",
             "TDDD20",
-            "TDDE34"
+            "TDDE34",
+            "TDDE52",
+            "TSIT02"
           ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30hp på avancerad nivå.",
@@ -698,7 +929,13 @@
           "profile_name": "Spelprogrammering",
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDC73",
+            "TDDD23",
+            "TDDD57",
+            "TSBK03",
+            "TSBK07"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36hp varav 30hp på avancerad nivå."
           ]
@@ -707,7 +944,9 @@
           "profile_name": "Storskalig mjukvaruutveckling",
           "req_profile_hp": 30,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDE52"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 30 hp på avancerad nivå."
           ]
@@ -716,7 +955,14 @@
           "profile_name": "Säkra system",
           "req_profile_hp": 36,
           "req_advanced_hp": 30,
-          "req_courses": [],
+          "req_courses": [
+            "TDDC90",
+            "TDDD89",
+            "TDDE21",
+            "TDDE62",
+            "TDDE63",
+            "TSIT02"
+          ],
           "notes": [
             "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå."
           ]
@@ -748,11 +994,11 @@
     {
       "program_code": "6CTBI",
       "summary": {
-        "req_profile_hp": null,
+        "req_profile_hp": 30,
         "req_advanced_hp": 90,
         "req_courses": [
-          "TFTB52",
-          "TAMS41"
+          "TAMS41",
+          "TFTB52"
         ],
         "notes": [
           "För att uppfylla krav för civilingenjörsexamen i teknisk biologi, 300 hp, skall studenten ha fullgjort:",
@@ -782,29 +1028,52 @@
       "profiles": [
         {
           "profile_name": "Industriella bioprocesser / Industrial Bioprocesses",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TAMS41",
+            "TAMS81",
+            "TANA21",
+            "TAOP88",
+            "TATM38",
+            "TBMT42",
+            "TEAE01",
+            "TEIO29",
+            "TEIO90",
+            "TEIO94",
+            "TFKE70",
+            "TFKE72",
+            "TFTB50",
+            "TFTB51",
+            "TFTB52",
+            "TFTB53",
+            "TMPS36",
+            "TMQU12",
+            "TMQU31",
+            "TMQU46",
+            "TPPE82",
+            "TSRT92"
+          ],
           "notes": []
         },
         {
           "profile_name": "Bioengineering / Bioengineering",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "För profilen Bioengineering ska en av följande kurser väljas: TEAE01, TMQU46, TMQU03, TEIO94, TEIO29, TPPE82.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "För profilen Industriella bioprocesser ska en av följande kurser väljas: TEAE01, TEIO94, TEIO29, TPPE82, TEIO90, TMQU12, TMQU31.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         }
@@ -814,11 +1083,10 @@
     {
       "program_code": "6CTMA",
       "summary": {
-        "req_profile_hp": null,
-        "req_advanced_hp": 90,
+        "req_profile_hp": 30,
+        "req_advanced_hp": 30,
         "req_courses": [
-          "TEAE01",
-          "TEIO94"
+          "TEAE01"
         ],
         "notes": [
           "För att uppfylla krav för civilingenjörsexamen i teknisk matematik 300 hp, ska studenten med godkänt resultat, ha fullgjort:",
@@ -844,106 +1112,106 @@
       "profiles": [
         {
           "profile_name": "En masterprofil omfattar 30 hp och består av obligatoriska och valbara kurser. Huvudområde är tillämpad matematik.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "En teknisk inriktning omfattar minst 36 hp.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Masterprofilerna och de tekniska inriktningarna påbörjas termin 7.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Undantagsvis kan någon enstaka kurs efter beslut av programnämnden få bytas ut, se särskilda regler för masterprofilerna.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Examensbeviset anger namnet på masterprofilen och vald inriktning.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Beräkningsmatematik och analys /Computational Mathematics and Analysis",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Matematisk statistik och optimeringslära / Mathematical Statistics and Optimization",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Autonoma system /Autonomous Systems/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Biomedicinsk modellering och simulering /Biomedical Modeling and Simulation/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Datadriven verksamhetsutveckling / Data-driven Quality Improvement /",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Finansiell matematik /Financial Mathematics/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Fysik /Physics/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Maskininlärning och datadriven analys /Machine Learning and Data Science/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Matematiskt datorseende /Mathematical Computer Vision/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Teoretisk datalogi /Theoretical Computer Science/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         }
@@ -953,17 +1221,10 @@
     {
       "program_code": "6CYYY",
       "summary": {
-        "req_profile_hp": null,
-        "req_advanced_hp": 90,
+        "req_profile_hp": 30,
+        "req_advanced_hp": 30,
         "req_courses": [
-          "TKMJ24",
-          "TKMJ15",
-          "TGTU94",
-          "TGTU84",
-          "TFYA85",
-          "TRTE21",
-          "TEAE01",
-          "TEIO94"
+          "TKMJ24"
         ],
         "notes": [
           "För att uppfylla kraven för civilingenjörsexamen i teknisk fysik och elektroteknik 300 hp, skall studenten, med godkänt resultat, ha fullgjort:",
@@ -995,212 +1256,376 @@
       "profiles": [
         {
           "profile_name": "En masterprofil omfattar 42-54 hp och består av obligatoriska och valbara kurser. Möjliga huvudområden är elektroteknik, tillämpad matematik, medicinsk teknik, teknisk fysik eller datateknik.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Masterprofilerna påbörjas termin 7.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Undantagsvis kan någon enstaka kurs efter beslut av programnämnden få bytas ut, se särskilda regler för masterprofilerna.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Examensbeviset anger namnet på masterprofilen som inriktning.",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Datorseende och signalanalys /Computer Vision and Signal Analysis/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TSBB06",
+            "TSBB08",
+            "TSBB21",
+            "TSBB22",
+            "TSDT14"
+          ],
           "notes": []
         },
         {
           "profile_name": "Inbyggda digitala system /Embedded digital systems/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Kommunikation /Communication/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TSDT14",
+            "TSIN01",
+            "TSKS15",
+            "TSKS25",
+            "TSKS35",
+            "TSKS36"
+          ],
           "notes": []
         },
         {
           "profile_name": "Mekatronik /Mechanics and Control/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TSEA81",
+            "TSRT28"
+          ],
           "notes": []
         },
         {
           "profile_name": "Mikroelektronik/Micro electronics/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Styr- och informationssystem /Control and Information Systems/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TATA85",
+            "TDDD12",
+            "TSEA81",
+            "TSRT07",
+            "TSRT09",
+            "TSRT28",
+            "TSRT78",
+            "TSRT92"
+          ],
           "notes": []
         },
         {
           "profile_name": "Datadriven analys och maskinintelligens /Data Science and Machine Intelligence/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TBMI26",
+            "TDDD20",
+            "TDDD89",
+            "TDDD95",
+            "TDDE01",
+            "TSBB06",
+            "TSBB22",
+            "TSKS15",
+            "TSKS25",
+            "TSKS33",
+            "TSRT92"
+          ],
           "notes": []
         },
         {
           "profile_name": "Medicinsk teknik /Biomedical Engineering/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TBME04",
+            "TBMT01",
+            "TBMT09",
+            "TBMT39",
+            "TBMT59"
+          ],
           "notes": []
         },
         {
           "profile_name": "Fotonik och kvantteknologi /Photonics and Quantum Technology/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TFFY54",
+            "TFYA97",
+            "TFYB13",
+            "TSIT11",
+            "TSIT12"
+          ],
           "notes": []
         },
         {
           "profile_name": "Teknisk fysik - Material- och nanofysik /Applied Physics - Materials and Nano Physics/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TFFM08",
+            "TFYB11",
+            "TFYB13",
+            "TFYM01",
+            "TFYM04"
+          ],
           "notes": []
         },
         {
           "profile_name": "Teknisk fysik - Teori, modellering och datorberäkningar /Applied Physics - Theory, Modelling and Computation/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TFFY54",
+            "TFYA18",
+            "TFYA40",
+            "TFYA90",
+            "TFYB13"
+          ],
           "notes": []
         },
         {
           "profile_name": "Finansiell matematik /Financial Mathematics/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TAMS29",
+            "TAMS32",
+            "TANA15",
+            "TATA85",
+            "TPPE17",
+            "TPPE53",
+            "TPPE61"
+          ],
           "notes": []
         },
         {
           "profile_name": "Teknisk matematik /Engineering Mathematics/",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TAMS32",
+            "TANA15",
+            "TAOP24",
+            "TATA85",
+            "TATM85",
+            "TEAE01",
+            "TEIO94",
+            "TFYA85",
+            "TGTU94",
+            "TKMJ15",
+            "TRTE21",
+            "TSRT28"
+          ],
           "notes": []
         },
         {
           "profile_name": "Datorseende och signalanalys",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TSBB06",
+            "TSBB08",
+            "TSBB21",
+            "TSBB22",
+            "TSDT14"
+          ],
           "notes": []
         },
         {
           "profile_name": "Inbyggda digitala system",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Kommunikation",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TSDT14",
+            "TSIN01",
+            "TSKS15",
+            "TSKS25",
+            "TSKS35",
+            "TSKS36"
+          ],
           "notes": []
         },
         {
           "profile_name": "Mekatronik",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TSEA81",
+            "TSRT28"
+          ],
           "notes": []
         },
         {
           "profile_name": "Mikroelektronik",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
           "req_courses": [],
           "notes": []
         },
         {
           "profile_name": "Styr- och informationssystem",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TATA85",
+            "TDDD12",
+            "TSEA81",
+            "TSRT07",
+            "TSRT09",
+            "TSRT28",
+            "TSRT78",
+            "TSRT92"
+          ],
           "notes": []
         },
         {
           "profile_name": "Datadriven analys och maskinintelligens",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TBMI26",
+            "TDDD20",
+            "TDDD89",
+            "TDDD95",
+            "TDDE01",
+            "TSBB06",
+            "TSBB22",
+            "TSKS15",
+            "TSKS25",
+            "TSKS33",
+            "TSRT92"
+          ],
           "notes": []
         },
         {
           "profile_name": "Medicinsk teknik",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TBME04",
+            "TBMT01",
+            "TBMT09",
+            "TBMT39",
+            "TBMT59"
+          ],
           "notes": []
         },
         {
           "profile_name": "Fotonik och kvantteknologi",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TFFY54",
+            "TFYA97",
+            "TFYB13",
+            "TSIT11",
+            "TSIT12"
+          ],
           "notes": []
         },
         {
           "profile_name": "Teknisk fysik - Material- och nanofysik",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TFFM08",
+            "TFYB11",
+            "TFYB13",
+            "TFYM01",
+            "TFYM04"
+          ],
           "notes": []
         },
         {
           "profile_name": "Teknisk fysik - Teori, modellering och datorberäkningar",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TFFY54",
+            "TFYA18",
+            "TFYA40",
+            "TFYA90",
+            "TFYB13"
+          ],
           "notes": []
         },
         {
           "profile_name": "Finansiell matematik",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TAMS29",
+            "TAMS32",
+            "TANA15",
+            "TATA85",
+            "TPPE17",
+            "TPPE53",
+            "TPPE61"
+          ],
           "notes": []
         },
         {
           "profile_name": "Teknisk matematik",
-          "req_profile_hp": null,
-          "req_advanced_hp": null,
-          "req_courses": [],
+          "req_profile_hp": 30,
+          "req_advanced_hp": 30,
+          "req_courses": [
+            "TAMS32",
+            "TANA15",
+            "TAOP24",
+            "TATA85",
+            "TATM85",
+            "TEAE01",
+            "TEIO94",
+            "TFYA85",
+            "TGTU94",
+            "TKMJ15",
+            "TRTE21",
+            "TSRT28"
+          ],
           "notes": []
         }
       ],

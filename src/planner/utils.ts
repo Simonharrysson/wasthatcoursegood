@@ -31,6 +31,13 @@ export function isAdvancedCourse(course: ProgramCourse) {
     return /^A/.test(upper) || upper.includes("ADV");
 }
 
+export function isThesisCourse(course: ProgramCourse) {
+    const code = course.courseCode?.toUpperCase() ?? "";
+    if (code.startsWith("TQ")) return true;
+    const text = `${course.swedishName ?? ""} ${course.englishName ?? ""}`.toLowerCase();
+    return text.includes("examensarbete") || text.includes("thesis");
+}
+
 export function getProgramLabel(code: string | null | undefined) {
     if (!code) return DEFAULT_PROGRAM_LABEL_FALLBACK;
     return PROGRAM_LABELS[code] ?? code;
@@ -78,9 +85,19 @@ export function summarizeRequirements(
 ): RequirementSummary[] {
     if (requirements.length === 0) return [];
 
-    const completedProfileHp = plannedCourses.reduce((sum, course) => sum + toNumber(course.credits), 0);
+    const completedProfileHp = plannedCourses.reduce((sum, course) => {
+        if (isThesisCourse(course)) {
+            return sum;
+        }
+        return sum + toNumber(course.credits);
+    }, 0);
     const completedAdvancedHp = plannedCourses.reduce(
-        (sum, course) => sum + (isAdvancedCourse(course) ? toNumber(course.credits) : 0),
+        (sum, course) => {
+            if (isThesisCourse(course)) {
+                return sum;
+            }
+            return sum + (isAdvancedCourse(course) ? toNumber(course.credits) : 0);
+        },
         0
     );
     const plannedCodeSet = new Set(plannedCourses.map((course) => course.courseCode));

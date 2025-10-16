@@ -1,7 +1,7 @@
 {
   "program_code": "6CMMM",
   "source_url": "https://studieinfo.liu.se/program/6cmmm",
-  "scraped_at": "2025-10-15T21:10:22.276075+00:00",
+  "scraped_at": "2025-10-16T20:41:38.565472+00:00",
   "summary": {
     "req_profile_hp": 60,
     "req_advanced_hp": 90,
@@ -38,18 +38,16 @@
               "text": "masterprofil om minst 60 hp inom samma masterprofil (inkl. projektkurs)"
             },
             {
-              "text": "kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:",
-              "subitems": [
-                {
-                  "text": "kurser om minst 18 hp på avancerad nivå inom huvudområdet Maskinteknik"
-                },
-                {
-                  "text": "kurser om minst 30 hp på avancerad nivå inom huvudområdet för masterexamen"
-                },
-                {
-                  "text": "examensarbete på 30 hp på avancerad nivå inom huvudområdet för masterexamen"
-                }
-              ]
+              "text": "kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:"
+            },
+            {
+              "text": "kurser om minst 18 hp på avancerad nivå inom huvudområdet Maskinteknik"
+            },
+            {
+              "text": "kurser om minst 30 hp på avancerad nivå inom huvudområdet för masterexamen"
+            },
+            {
+              "text": "examensarbete på 30 hp på avancerad nivå inom huvudområdet för masterexamen"
             },
             {
               "text": "kraven för godkänt examensarbete examinerat vid Tekniska högskolan vid Linköpings universitet."
@@ -59,7 +57,8 @@
             }
           ]
         }
-      ]
+      ],
+      "text": "Examenskrav\nFör att uppfylla krav för civilingenjörsexamen i maskinteknik, 300 hp, skall studenten ha fullgjort:\n- kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser samt valfria kurser ur programplanen inklusive examensarbete så att 300 hp uppnås.\n- masterprofil om minst 60 hp inom samma masterprofil (inkl. projektkurs)\n- kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:\n- kurser om minst 18 hp på avancerad nivå inom huvudområdet Maskinteknik\n- kurser om minst 30 hp på avancerad nivå inom huvudområdet för masterexamen\n- examensarbete på 30 hp på avancerad nivå inom huvudområdet för masterexamen\n- kraven för godkänt examensarbete examinerat vid Tekniska högskolan vid Linköpings universitet.\n- minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet."
     }
   ]
 }

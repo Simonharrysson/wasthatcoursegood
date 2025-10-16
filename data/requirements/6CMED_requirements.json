@@ -1,21 +1,13 @@
 {
   "program_code": "6CMED",
   "source_url": "https://studieinfo.liu.se/program/6cmed",
-  "scraped_at": "2025-10-15T21:10:20.118130+00:00",
+  "scraped_at": "2025-10-16T20:41:36.771608+00:00",
   "summary": {
-    "req_profile_hp": null,
-    "req_advanced_hp": 90,
+    "req_profile_hp": 30,
+    "req_advanced_hp": 30,
     "req_courses": [
-      "TKMJ24",
-      "TKMJ15",
-      "TGTU94",
-      "TGTU84",
-      "TFYA85",
-      "TRTE21",
       "TEAE01",
-      "TEIO94",
-      "TBMI32",
-      "TEIO95"
+      "TKMJ24"
     ],
     "notes": [
       "För att uppfylla krav för civilingenjörsexamen i medicinsk teknik 300 hp, ska studenten med godkänt resultat, ha fullgjort:",
@@ -64,86 +56,170 @@
   "profiles": [
     {
       "profile_name": "En masterprofil består av obligatoriska och valbara kurser. Möjliga huvudområden är elektroteknik, medicinsk teknik eller teknisk fysik.",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": []
     },
     {
       "profile_name": "Masterprofilerna påbörjas termin 7.",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": []
     },
     {
       "profile_name": "Undantagsvis kan någon enstaka kurs efter beslut av programnämnden få bytas ut, se särskilda regler för masterprofilerna.",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": []
     },
     {
       "profile_name": "Examensbeviset anger namnet på masterprofilen som inriktning.",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": []
     },
     {
       "profile_name": "Medicinsk bildanalys och visualisering /Biomedical Image Analysis and Visualization/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TBMI02",
+        "TBMI26",
+        "TBMT01",
+        "TBMT59",
+        "TSBB22",
+        "TSBK07",
+        "TSDT14"
+      ],
       "notes": []
     },
     {
       "profile_name": "Medicintekniska modeller /Models in Biomedical Engineering/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TBME08",
+        "TBMI19",
+        "TBMT01",
+        "TBMT09",
+        "TBMT39",
+        "TBMT57",
+        "TEAE01",
+        "TEIO94",
+        "TFYA85",
+        "TGTU94",
+        "TKMJ15",
+        "TRTE21",
+        "TSDT14"
+      ],
       "notes": []
     },
     {
       "profile_name": "E-hälsa /eHealth/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TBME08",
+        "TBMI04",
+        "TBMI19",
+        "TBMI28",
+        "TBMI32",
+        "TBMT01",
+        "TDDC73",
+        "TDDD38",
+        "TDDD97",
+        "TSDT14"
+      ],
       "notes": []
     },
     {
       "profile_name": "Medicintekniska material /Biomedical Engineering Materials/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TBMT39",
+        "TFKE59",
+        "TFYA37",
+        "TFYA47",
+        "TFYB11",
+        "TFYB13",
+        "TFYM01",
+        "TFYM04"
+      ],
       "notes": []
     },
     {
       "profile_name": "Medicinsk bildanalys och visualisering",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TBMI02",
+        "TBMI26",
+        "TBMT01",
+        "TBMT59",
+        "TSBB22",
+        "TSBK07",
+        "TSDT14"
+      ],
       "notes": []
     },
     {
       "profile_name": "Medicintekniska modeller",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TBME08",
+        "TBMI19",
+        "TBMT01",
+        "TBMT09",
+        "TBMT39",
+        "TBMT57",
+        "TEAE01",
+        "TEIO94",
+        "TFYA85",
+        "TGTU94",
+        "TKMJ15",
+        "TRTE21",
+        "TSDT14"
+      ],
       "notes": []
     },
     {
       "profile_name": "E-hälsa",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TBME08",
+        "TBMI04",
+        "TBMI19",
+        "TBMI28",
+        "TBMI32",
+        "TBMT01",
+        "TDDC73",
+        "TDDD38",
+        "TDDD97",
+        "TSDT14"
+      ],
       "notes": []
     },
     {
       "profile_name": "Medicintekniska material",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TBMT39",
+        "TFKE59",
+        "TFYA37",
+        "TFYA47",
+        "TFYB11",
+        "TFYB13",
+        "TFYM01",
+        "TFYM04"
+      ],
       "notes": []
     }
   ],
@@ -190,69 +266,61 @@
           "type": "list",
           "items": [
             {
-              "text": "Samhälleliga villkor inklusive ekonomiskt, socialt och ekologiskt hållbar utveckling (MTS)",
-              "subitems": [
-                {
-                  "text": "TKMJ24 Miljöteknik"
-                },
-                {
-                  "text": "TKMJ15 Miljömanagement"
-                },
-                {
-                  "text": "TGTU94 Teknik och etik"
-                },
-                {
-                  "text": "TGTU84 Mångfald och genus inom teknikutveckling"
-                },
-                {
-                  "text": "TFYA85 Alternativa energikällor och deras tillämpningar"
-                },
-                {
-                  "text": "TRTE21 E-hälsa: från idé till genomslag"
-                },
-                {
-                  "text": "ska minst 6 hp läsas med godkänt resultat bland kurserna"
-                }
-              ]
+              "text": "Samhälleliga villkor inklusive ekonomiskt, socialt och ekologiskt hållbar utveckling (MTS)"
             },
             {
-              "text": "Företags- och affärsmässiga villkor",
-              "subitems": [
-                {
-                  "text": "TEAE01 Industriell ekonomi"
-                },
-                {
-                  "text": "TEIO94 Entreprenörskap och idéutveckling"
-                },
-                {
-                  "text": "TBMI32 E-hälsa: från idé till genomslag",
-                  "subitems": [
-                    {
-                      "text": "TEIO94 och TEIO95 eller TBMI32 får ej samtidigt räknas med i examen."
-                    }
-                  ]
-                },
-                {
-                  "text": "ska minst 6 hp läsas med godkänt resultat bland kurserna"
-                }
-              ]
+              "text": "TKMJ24 Miljöteknik"
             },
             {
-              "text": "Att kommunicera på främmande språk",
-              "subitems": [
-                {
-                  "text": "Godkänt examensarbete skrivet på engelska"
-                },
-                {
-                  "text": "Godkänt resultat på kurs i engelska (eller annat främmande språk) om minst 6hp"
-                },
-                {
-                  "text": "Utlandsstudier knutna till utbildningen under minst ett halvt år i icke-skandinaviskt land. Minst 30 hp ska ha tillgodoräknats inom MED-programmet."
-                },
-                {
-                  "text": "ska något av följande krav vara uppfyllt"
-                }
-              ]
+              "text": "TKMJ15 Miljömanagement"
+            },
+            {
+              "text": "TGTU94 Teknik och etik"
+            },
+            {
+              "text": "TGTU84 Mångfald och genus inom teknikutveckling"
+            },
+            {
+              "text": "TFYA85 Alternativa energikällor och deras tillämpningar"
+            },
+            {
+              "text": "TRTE21 E-hälsa: från idé till genomslag"
+            },
+            {
+              "text": "ska minst 6 hp läsas med godkänt resultat bland kurserna"
+            },
+            {
+              "text": "Företags- och affärsmässiga villkor"
+            },
+            {
+              "text": "TEAE01 Industriell ekonomi"
+            },
+            {
+              "text": "TEIO94 Entreprenörskap och idéutveckling"
+            },
+            {
+              "text": "TBMI32 E-hälsa: från idé till genomslag"
+            },
+            {
+              "text": "TEIO94 och TEIO95 eller TBMI32 får ej samtidigt räknas med i examen."
+            },
+            {
+              "text": "ska minst 6 hp läsas med godkänt resultat bland kurserna"
+            },
+            {
+              "text": "Att kommunicera på främmande språk"
+            },
+            {
+              "text": "Godkänt examensarbete skrivet på engelska"
+            },
+            {
+              "text": "Godkänt resultat på kurs i engelska (eller annat främmande språk) om minst 6hp"
+            },
+            {
+              "text": "Utlandsstudier knutna till utbildningen under minst ett halvt år i icke-skandinaviskt land. Minst 30 hp ska ha tillgodoräknats inom MED-programmet."
+            },
+            {
+              "text": "ska något av följande krav vara uppfyllt"
             }
           ]
         },
@@ -260,7 +328,8 @@
           "type": "paragraph",
           "text": "Maximalt kan 18hp av kurser utanför programplanen, inom språk, ekonomi, ledarskap eller annat område relevant för utbildningen, räknas med i examen."
         }
-      ]
+      ],
+      "text": "Examenskrav\nFör att uppfylla krav för civilingenjörsexamen i medicinsk teknik 300 hp, ska studenten med godkänt resultat, ha fullgjort:\n- samtliga obligatoriska kurser på programmet\n- en masterprofil med tillhörande obligatoriska och valbara kurser\n- valbara kurser i programplanen så att kravet på 300 hp uppnås\n- minst 90 hp på avancerad nivå, inklusive examensarbete (30 hp) varav 60 hp (kurser + examensarbete) inom huvudområdet\n- ett examensarbete omfattande 30 hp på avancerad nivå eller motsvarande examinerat vid Tekniska högskolan vid Linköpings universitet\n- minst 45 hp sammantaget från kurser på grundläggande nivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet.\nSärskilda kurskrav\nFör att uppfylla målen under rubriken (se ovan):\n- Samhälleliga villkor inklusive ekonomiskt, socialt och ekologiskt hållbar utveckling (MTS)\n- TKMJ24 Miljöteknik\n- TKMJ15 Miljömanagement\n- TGTU94 Teknik och etik\n- TGTU84 Mångfald och genus inom teknikutveckling\n- TFYA85 Alternativa energikällor och deras tillämpningar\n- TRTE21 E-hälsa: från idé till genomslag\n- ska minst 6 hp läsas med godkänt resultat bland kurserna\n- Företags- och affärsmässiga villkor\n- TEAE01 Industriell ekonomi\n- TEIO94 Entreprenörskap och idéutveckling\n- TBMI32 E-hälsa: från idé till genomslag\n- TEIO94 och TEIO95 eller TBMI32 får ej samtidigt räknas med i examen.\n- ska minst 6 hp läsas med godkänt resultat bland kurserna\n- Att kommunicera på främmande språk\n- Godkänt examensarbete skrivet på engelska\n- Godkänt resultat på kurs i engelska (eller annat främmande språk) om minst 6hp\n- Utlandsstudier knutna till utbildningen under minst ett halvt år i icke-skandinaviskt land. Minst 30 hp ska ha tillgodoräknats inom MED-programmet.\n- ska något av följande krav vara uppfyllt\nMaximalt kan 18hp av kurser utanför programplanen, inom språk, ekonomi, ledarskap eller annat område relevant för utbildningen, räknas med i examen."
     }
   ]
 }

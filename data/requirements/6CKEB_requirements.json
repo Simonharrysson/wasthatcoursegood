@@ -1,14 +1,14 @@
 {
   "program_code": "6CKEB",
   "source_url": "https://studieinfo.liu.se/program/6ckeb",
-  "scraped_at": "2025-10-15T21:10:19.045316+00:00",
+  "scraped_at": "2025-10-16T20:41:36.059732+00:00",
   "summary": {
-    "req_profile_hp": null,
+    "req_profile_hp": 30,
     "req_advanced_hp": 90,
     "req_courses": [
-      "TFTB52",
+      "TAMS41",
       "TFKE66",
-      "TAMS41"
+      "TFTB52"
     ],
     "notes": [
       "För att uppfylla krav för civilingenjörsexamen i kemisk biologi, 300 hp, skall studenten ha fullgjort:",
@@ -46,29 +46,73 @@
   "profiles": [
     {
       "profile_name": "Protein Science and Technology / Protein Science and Technology",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TAMS41",
+        "TAMS81",
+        "TANA21",
+        "TAOP88",
+        "TATM38",
+        "TBMT42",
+        "TEAE01",
+        "TEIO29",
+        "TEIO94",
+        "TFKE57",
+        "TFKE65",
+        "TFKE66",
+        "TFKE67",
+        "TFKE73",
+        "TFTB34",
+        "TFTB46",
+        "TMQU03",
+        "TMQU46",
+        "TPPE82",
+        "TSRT92"
+      ],
       "notes": []
     },
     {
       "profile_name": "Industriella bioprocesser / Industrial Bioprocesses",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TAMS41",
+        "TAMS81",
+        "TANA21",
+        "TAOP88",
+        "TATM38",
+        "TBMT42",
+        "TEAE01",
+        "TEIO29",
+        "TEIO90",
+        "TEIO94",
+        "TFKE70",
+        "TFKE72",
+        "TFTB50",
+        "TFTB51",
+        "TFTB52",
+        "TFTB53",
+        "TMPS36",
+        "TMQU12",
+        "TMQU31",
+        "TMQU46",
+        "TPPE82",
+        "TSRT92"
+      ],
       "notes": []
     },
     {
       "profile_name": "För profilen Protein Science and Technology ska en av följande kurser väljas: TEAE01, TMQU46, TMQU03, TEIO94, TEIO29, TPPE82.",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": []
     },
     {
       "profile_name": "För profilen Industriella bioprocesser ska en av följande kurser väljas: TEAE01, TEIO94, TEIO29, TPPE82, TEIO90, TMQU12, TMQU31.",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": []
     }
@@ -85,26 +129,22 @@
           "type": "list",
           "items": [
             {
-              "text": "kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser kompletterat med valbara kurser ur programplanen (inklusive kandidatprojekt och examensarbete) så att 300 hp uppnås.",
-              "subitems": [
-                {
-                  "text": "i de obligatoriska kurserna ingår att välja en extra kurs i matematik ur utbudet markerade o/v i programplanen."
-                },
-                {
-                  "text": "i de obligatoriska kurserna ingår även att välja en kurs i affärsmässighet och industriella perspektiv ur utbudet markerade o/v i programplanen."
-                }
-              ]
+              "text": "kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser kompletterat med valbara kurser ur programplanen (inklusive kandidatprojekt och examensarbete) så att 300 hp uppnås."
             },
             {
-              "text": "kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:",
-              "subitems": [
-                {
-                  "text": "kurser om minst 30 hp på avancerad nivå inom huvudområdet"
-                },
-                {
-                  "text": "examensarbete på 30 hp på avancerad nivå inom huvudområdet"
-                }
-              ]
+              "text": "i de obligatoriska kurserna ingår att välja en extra kurs i matematik ur utbudet markerade o/v i programplanen."
+            },
+            {
+              "text": "i de obligatoriska kurserna ingår även att välja en kurs i affärsmässighet och industriella perspektiv ur utbudet markerade o/v i programplanen."
+            },
+            {
+              "text": "kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:"
+            },
+            {
+              "text": "kurser om minst 30 hp på avancerad nivå inom huvudområdet"
+            },
+            {
+              "text": "examensarbete på 30 hp på avancerad nivå inom huvudområdet"
             },
             {
               "text": "följt programplanen för en masterprofil alternativt följt en godkänd individuell masterprofil."
@@ -137,7 +177,7 @@
           "text": "För studier inom tekniska fakultetens utbytesprogram görs en helhetsbedömning att motsvarande nivå uppnåtts. Detta innebär inga specifika kurskrav, men kurserna skall läsas i linje med programmets inriktning."
         },
         {
-          "type": "subheading",
+          "type": "paragraph",
           "text": "Särskilda kurskrav för individuell profil"
         },
         {
@@ -165,7 +205,8 @@
           "type": "paragraph",
           "text": "I övrigt gäller examenskraven för programmet."
         }
-      ]
+      ],
+      "text": "Examenskrav\nFör att uppfylla krav för civilingenjörsexamen i kemisk biologi, 300 hp, skall studenten ha fullgjort:\n- kursfordringar med godkänt resultat innefattande samtliga obligatoriska kurser kompletterat med valbara kurser ur programplanen (inklusive kandidatprojekt och examensarbete) så att 300 hp uppnås.\n- i de obligatoriska kurserna ingår att välja en extra kurs i matematik ur utbudet markerade o/v i programplanen.\n- i de obligatoriska kurserna ingår även att välja en kurs i affärsmässighet och industriella perspektiv ur utbudet markerade o/v i programplanen.\n- kursfordringar om minst 90 hp på avancerad nivå. Däri skall ingå:\n- kurser om minst 30 hp på avancerad nivå inom huvudområdet\n- examensarbete på 30 hp på avancerad nivå inom huvudområdet\n- följt programplanen för en masterprofil alternativt följt en godkänd individuell masterprofil.\n- kraven för godkänt kandidatprojekt\n- minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet.\n- kraven för godkänt examensarbete examinerat vid tekniska fakulteten vid Linköpings universitet.\nNär kraven för civilingenjörsexamen i kemisk biologi är uppfyllda är även kraven för teknologie masterexamen inom relevant huvudområde uppfyllda och därmed utfärdas två examina.\nUppfylls kraven för en profil anges detta i examensbeviset.\nKurser som överlappar varandra innehållsmässigt får ej ingå i examen samtidigt. Om kurser delvis överlappar varandra kan del av kurs få räknas in. Beslut av dessa fall görs av programnämnden.\nFör studier inom tekniska fakultetens utbytesprogram görs en helhetsbedömning att motsvarande nivå uppnåtts. Detta innebär inga specifika kurskrav, men kurserna skall läsas i linje med programmets inriktning.\nSärskilda kurskrav för individuell profil\nI en individuell profil skall följande programobligatoriska kurser ingå:\n- Projektkurs TFKE66/TFTB52 eller motsvarande, minst 6 hp\n- TAMS41 Statistisk modellering med regressionsmetoder\n- En ytterligare kurs i matematik/tillämpning av matematik ur utbudet markerade o/v i programplanen, eller motsvarande, minst 6 hp\n- En kurs i affärsmässighet och industriella perspektiv ur utbudet markerade o/v i programplanen, eller motsvarande, minst 6 hp\nI övrigt gäller examenskraven för programmet."
     }
   ]
 }

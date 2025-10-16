@@ -1,19 +1,12 @@
 {
   "program_code": "6CYYY",
   "source_url": "https://studieinfo.liu.se/program/6cyyy",
-  "scraped_at": "2025-10-15T21:10:25.569763+00:00",
+  "scraped_at": "2025-10-16T20:41:41.160398+00:00",
   "summary": {
-    "req_profile_hp": null,
-    "req_advanced_hp": 90,
+    "req_profile_hp": 30,
+    "req_advanced_hp": 30,
     "req_courses": [
-      "TKMJ24",
-      "TKMJ15",
-      "TGTU94",
-      "TGTU84",
-      "TFYA85",
-      "TRTE21",
-      "TEAE01",
-      "TEIO94"
+      "TKMJ24"
     ],
     "notes": [
       "För att uppfylla kraven för civilingenjörsexamen i teknisk fysik och elektroteknik 300 hp, skall studenten, med godkänt resultat, ha fullgjort:",
@@ -68,212 +61,376 @@
   "profiles": [
     {
       "profile_name": "En masterprofil omfattar 42-54 hp och består av obligatoriska och valbara kurser. Möjliga huvudområden är elektroteknik, tillämpad matematik, medicinsk teknik, teknisk fysik eller datateknik.",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": []
     },
     {
       "profile_name": "Masterprofilerna påbörjas termin 7.",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": []
     },
     {
       "profile_name": "Undantagsvis kan någon enstaka kurs efter beslut av programnämnden få bytas ut, se särskilda regler för masterprofilerna.",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": []
     },
     {
       "profile_name": "Examensbeviset anger namnet på masterprofilen som inriktning.",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": []
     },
     {
       "profile_name": "Datorseende och signalanalys /Computer Vision and Signal Analysis/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TSBB06",
+        "TSBB08",
+        "TSBB21",
+        "TSBB22",
+        "TSDT14"
+      ],
       "notes": []
     },
     {
       "profile_name": "Inbyggda digitala system /Embedded digital systems/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": []
     },
     {
       "profile_name": "Kommunikation /Communication/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TSDT14",
+        "TSIN01",
+        "TSKS15",
+        "TSKS25",
+        "TSKS35",
+        "TSKS36"
+      ],
       "notes": []
     },
     {
       "profile_name": "Mekatronik /Mechanics and Control/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TSEA81",
+        "TSRT28"
+      ],
       "notes": []
     },
     {
       "profile_name": "Mikroelektronik/Micro electronics/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": []
     },
     {
       "profile_name": "Styr- och informationssystem /Control and Information Systems/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TATA85",
+        "TDDD12",
+        "TSEA81",
+        "TSRT07",
+        "TSRT09",
+        "TSRT28",
+        "TSRT78",
+        "TSRT92"
+      ],
       "notes": []
     },
     {
       "profile_name": "Datadriven analys och maskinintelligens /Data Science and Machine Intelligence/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TBMI26",
+        "TDDD20",
+        "TDDD89",
+        "TDDD95",
+        "TDDE01",
+        "TSBB06",
+        "TSBB22",
+        "TSKS15",
+        "TSKS25",
+        "TSKS33",
+        "TSRT92"
+      ],
       "notes": []
     },
     {
       "profile_name": "Medicinsk teknik /Biomedical Engineering/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TBME04",
+        "TBMT01",
+        "TBMT09",
+        "TBMT39",
+        "TBMT59"
+      ],
       "notes": []
     },
     {
       "profile_name": "Fotonik och kvantteknologi /Photonics and Quantum Technology/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TFFY54",
+        "TFYA97",
+        "TFYB13",
+        "TSIT11",
+        "TSIT12"
+      ],
       "notes": []
     },
     {
       "profile_name": "Teknisk fysik - Material- och nanofysik /Applied Physics - Materials and Nano Physics/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TFFM08",
+        "TFYB11",
+        "TFYB13",
+        "TFYM01",
+        "TFYM04"
+      ],
       "notes": []
     },
     {
       "profile_name": "Teknisk fysik - Teori, modellering och datorberäkningar /Applied Physics - Theory, Modelling and Computation/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TFFY54",
+        "TFYA18",
+        "TFYA40",
+        "TFYA90",
+        "TFYB13"
+      ],
       "notes": []
     },
     {
       "profile_name": "Finansiell matematik /Financial Mathematics/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TAMS29",
+        "TAMS32",
+        "TANA15",
+        "TATA85",
+        "TPPE17",
+        "TPPE53",
+        "TPPE61"
+      ],
       "notes": []
     },
     {
       "profile_name": "Teknisk matematik /Engineering Mathematics/",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TAMS32",
+        "TANA15",
+        "TAOP24",
+        "TATA85",
+        "TATM85",
+        "TEAE01",
+        "TEIO94",
+        "TFYA85",
+        "TGTU94",
+        "TKMJ15",
+        "TRTE21",
+        "TSRT28"
+      ],
       "notes": []
     },
     {
       "profile_name": "Datorseende och signalanalys",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TSBB06",
+        "TSBB08",
+        "TSBB21",
+        "TSBB22",
+        "TSDT14"
+      ],
       "notes": []
     },
     {
       "profile_name": "Inbyggda digitala system",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": []
     },
     {
       "profile_name": "Kommunikation",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TSDT14",
+        "TSIN01",
+        "TSKS15",
+        "TSKS25",
+        "TSKS35",
+        "TSKS36"
+      ],
       "notes": []
     },
     {
       "profile_name": "Mekatronik",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TSEA81",
+        "TSRT28"
+      ],
       "notes": []
     },
     {
       "profile_name": "Mikroelektronik",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": []
     },
     {
       "profile_name": "Styr- och informationssystem",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TATA85",
+        "TDDD12",
+        "TSEA81",
+        "TSRT07",
+        "TSRT09",
+        "TSRT28",
+        "TSRT78",
+        "TSRT92"
+      ],
       "notes": []
     },
     {
       "profile_name": "Datadriven analys och maskinintelligens",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TBMI26",
+        "TDDD20",
+        "TDDD89",
+        "TDDD95",
+        "TDDE01",
+        "TSBB06",
+        "TSBB22",
+        "TSKS15",
+        "TSKS25",
+        "TSKS33",
+        "TSRT92"
+      ],
       "notes": []
     },
     {
       "profile_name": "Medicinsk teknik",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TBME04",
+        "TBMT01",
+        "TBMT09",
+        "TBMT39",
+        "TBMT59"
+      ],
       "notes": []
     },
     {
       "profile_name": "Fotonik och kvantteknologi",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TFFY54",
+        "TFYA97",
+        "TFYB13",
+        "TSIT11",
+        "TSIT12"
+      ],
       "notes": []
     },
     {
       "profile_name": "Teknisk fysik - Material- och nanofysik",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TFFM08",
+        "TFYB11",
+        "TFYB13",
+        "TFYM01",
+        "TFYM04"
+      ],
       "notes": []
     },
     {
       "profile_name": "Teknisk fysik - Teori, modellering och datorberäkningar",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TFFY54",
+        "TFYA18",
+        "TFYA40",
+        "TFYA90",
+        "TFYB13"
+      ],
       "notes": []
     },
     {
       "profile_name": "Finansiell matematik",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TAMS29",
+        "TAMS32",
+        "TANA15",
+        "TATA85",
+        "TPPE17",
+        "TPPE53",
+        "TPPE61"
+      ],
       "notes": []
     },
     {
       "profile_name": "Teknisk matematik",
-      "req_profile_hp": null,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_profile_hp": 30,
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TAMS32",
+        "TANA15",
+        "TAOP24",
+        "TATA85",
+        "TATM85",
+        "TEAE01",
+        "TEIO94",
+        "TFYA85",
+        "TGTU94",
+        "TKMJ15",
+        "TRTE21",
+        "TSRT28"
+      ],
       "notes": []
     }
   ],
@@ -320,52 +477,46 @@
           "type": "list",
           "items": [
             {
-              "text": "Samhälleliga villkor inklusive ekonomiskt, socialt och ekologiskt hållbar utveckling (MTS) skall minst 6 hp vara godkända av följande kurser;",
-              "subitems": [
-                {
-                  "text": "TKMJ24 Miljöteknik"
-                },
-                {
-                  "text": "TKMJ15 Miljömanagement"
-                },
-                {
-                  "text": "TGTU94 Teknik och etik"
-                },
-                {
-                  "text": "TGTU84 Mångfald och genus inom teknikutveckling"
-                },
-                {
-                  "text": "TFYA85 Alternativa energikällor och deras tillämpningar"
-                },
-                {
-                  "text": "TRTE21 Kemi för rening och återvinning"
-                }
-              ]
+              "text": "Samhälleliga villkor inklusive ekonomiskt, socialt och ekologiskt hållbar utveckling (MTS) skall minst 6 hp vara godkända av följande kurser;"
             },
             {
-              "text": "Företags- och affärsmässiga villkor skall minst 6 hp vara godkända av följande kurser",
-              "subitems": [
-                {
-                  "text": "TEAE01 Industriell ekonomi"
-                },
-                {
-                  "text": "TEIO94 Entreprenörskap och idéutveckling"
-                }
-              ]
+              "text": "TKMJ24 Miljöteknik"
             },
             {
-              "text": "Att kommunicera på främmande språk skall något av följande krav vara uppfyllt",
-              "subitems": [
-                {
-                  "text": "Godkänt examensarbete skrivet på engelska"
-                },
-                {
-                  "text": "Godkänd kurs i engelska (eller annat främmande språk) om minst 6hp"
-                },
-                {
-                  "text": "Godkända utlandsstudier knutna till utbildningen under minst ett halvt år i icke-skandinaviskt land. Minst 30hp skall ha tillgodoräknats inom Y-programmet"
-                }
-              ]
+              "text": "TKMJ15 Miljömanagement"
+            },
+            {
+              "text": "TGTU94 Teknik och etik"
+            },
+            {
+              "text": "TGTU84 Mångfald och genus inom teknikutveckling"
+            },
+            {
+              "text": "TFYA85 Alternativa energikällor och deras tillämpningar"
+            },
+            {
+              "text": "TRTE21 Kemi för rening och återvinning"
+            },
+            {
+              "text": "Företags- och affärsmässiga villkor skall minst 6 hp vara godkända av följande kurser"
+            },
+            {
+              "text": "TEAE01 Industriell ekonomi"
+            },
+            {
+              "text": "TEIO94 Entreprenörskap och idéutveckling"
+            },
+            {
+              "text": "Att kommunicera på främmande språk skall något av följande krav vara uppfyllt"
+            },
+            {
+              "text": "Godkänt examensarbete skrivet på engelska"
+            },
+            {
+              "text": "Godkänd kurs i engelska (eller annat främmande språk) om minst 6hp"
+            },
+            {
+              "text": "Godkända utlandsstudier knutna till utbildningen under minst ett halvt år i icke-skandinaviskt land. Minst 30hp skall ha tillgodoräknats inom Y-programmet"
             }
           ]
         },
@@ -373,7 +524,8 @@
           "type": "paragraph",
           "text": "Maximalt kan 18hp av kurser utanför programplanen, inom språk, ekonomi, ledarskap eller annat område relevant för utbildningen, räknas med i examen."
         }
-      ]
+      ],
+      "text": "Examenskrav\nFör att uppfylla kraven för civilingenjörsexamen i teknisk fysik och elektroteknik 300 hp, skall studenten, med godkänt resultat, ha fullgjort:\n- samtliga obligatoriska kurser på programmet\n- en masterprofil med tillhörande obligatoriska och valbara kurser\n- valbara kurser i programplanen så att kravet på 300 hp uppnås\n- minst 90 hp på avancerad nivå, inklusive examensarbete (30 hp) varav 60 hp (kurser + examensarbete) inom huvudområdet\n- ett examensarbete omfattande 30 hp på avancerad nivå eller motsvarande examinerat vid Tekniska högskolan vid Linköpings universitet\n- minst 45 hp sammantaget från kurser på grundläggande nivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls med obligatoriska kurser på programmet.\nSärskilda kurskrav\nFör att uppfylla målen under rubriken (se ovan)\n- Samhälleliga villkor inklusive ekonomiskt, socialt och ekologiskt hållbar utveckling (MTS) skall minst 6 hp vara godkända av följande kurser;\n- TKMJ24 Miljöteknik\n- TKMJ15 Miljömanagement\n- TGTU94 Teknik och etik\n- TGTU84 Mångfald och genus inom teknikutveckling\n- TFYA85 Alternativa energikällor och deras tillämpningar\n- TRTE21 Kemi för rening och återvinning\n- Företags- och affärsmässiga villkor skall minst 6 hp vara godkända av följande kurser\n- TEAE01 Industriell ekonomi\n- TEIO94 Entreprenörskap och idéutveckling\n- Att kommunicera på främmande språk skall något av följande krav vara uppfyllt\n- Godkänt examensarbete skrivet på engelska\n- Godkänd kurs i engelska (eller annat främmande språk) om minst 6hp\n- Godkända utlandsstudier knutna till utbildningen under minst ett halvt år i icke-skandinaviskt land. Minst 30hp skall ha tillgodoräknats inom Y-programmet\nMaximalt kan 18hp av kurser utanför programplanen, inom språk, ekonomi, ledarskap eller annat område relevant för utbildningen, räknas med i examen."
     }
   ]
 }

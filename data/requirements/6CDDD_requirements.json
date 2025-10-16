@@ -1,13 +1,14 @@
 {
   "program_code": "6CDDD",
   "source_url": "https://studieinfo.liu.se/program/6cddd",
-  "scraped_at": "2025-10-15T21:10:15.094689+00:00",
+  "scraped_at": "2025-10-16T20:41:33.161225+00:00",
   "summary": {
-    "req_profile_hp": null,
+    "req_profile_hp": 30,
     "req_advanced_hp": 90,
     "req_courses": [
       "TANA21",
-      "TANA24"
+      "TANA24",
+      "TDDD89"
     ],
     "notes": [
       "För att uppfylla krav för civilingenjörsexamen i datateknik, 300 hp, skall studenten, med godkänt resultat ha fullgjort:",
@@ -40,7 +41,12 @@
       "profile_name": "AI och maskininlärning",
       "req_profile_hp": 36,
       "req_advanced_hp": 30,
-      "req_courses": [],
+      "req_courses": [
+        "TDDC17",
+        "TDDE01",
+        "TDDE19",
+        "TGTU99"
+      ],
       "notes": [
         "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
       ]
@@ -49,7 +55,13 @@
       "profile_name": "Autonoma system",
       "req_profile_hp": 36,
       "req_advanced_hp": 30,
-      "req_courses": [],
+      "req_courses": [
+        "TDDC17",
+        "TDDE01",
+        "TSBB08",
+        "TSFS12",
+        "TSRT07"
+      ],
       "notes": [
         "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
       ]
@@ -57,8 +69,12 @@
     {
       "profile_name": "Datorseende och signalanalys",
       "req_profile_hp": 36,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TSBB06",
+        "TSBB08",
+        "TSBB21"
+      ],
       "notes": [
         "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå"
       ]
@@ -66,8 +82,10 @@
     {
       "profile_name": "Datorsystem",
       "req_profile_hp": 48,
-      "req_advanced_hp": null,
-      "req_courses": [],
+      "req_advanced_hp": 30,
+      "req_courses": [
+        "TDDE21"
+      ],
       "notes": [
         "Obligatoriska och valbara kurser i profilen, minst 48 hp ska ingå"
       ]
@@ -75,7 +93,7 @@
     {
       "profile_name": "Elektronik",
       "req_profile_hp": 36,
-      "req_advanced_hp": null,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": [
         "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå"
@@ -83,9 +101,19 @@
     },
     {
       "profile_name": "Industriell ekonomi",
-      "req_profile_hp": null,
+      "req_profile_hp": 30,
       "req_advanced_hp": 30,
-      "req_courses": [],
+      "req_courses": [
+        "TDDC34",
+        "TDDE02",
+        "TDEI74",
+        "TEAE01",
+        "TEIM11",
+        "TEIO06",
+        "TEIO13",
+        "TEIO32",
+        "TEIO90"
+      ],
       "notes": [
         "Obligatoriska kurser i profilen, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
       ]
@@ -94,7 +122,10 @@
       "profile_name": "Medicinsk informatik",
       "req_profile_hp": 36,
       "req_advanced_hp": 30,
-      "req_courses": [],
+      "req_courses": [
+        "TBME04",
+        "TBMI19"
+      ],
       "notes": [
         "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå, kompletteras med övrigt kursutbud för att uppnå minst 30 hp på avancerad nivå i för programmet tillåtet huvudområde för masterexamen."
       ]
@@ -104,11 +135,14 @@
       "req_profile_hp": 42,
       "req_advanced_hp": 30,
       "req_courses": [
-        "TDDD20",
-        "TDDE34",
-        "TDDD14",
+        "TATA64",
         "TDDD08",
-        "TATA64"
+        "TDDD14",
+        "TDDD20",
+        "TDDD37",
+        "TDDE34",
+        "TDDE52",
+        "TSIT02"
       ],
       "notes": [
         "Obligatoriska och valbara kurser i profilen, minst 42 hp varav 30 hp på avancerad nivå.",
@@ -119,7 +153,13 @@
       "profile_name": "Spelprogrammering",
       "req_profile_hp": 36,
       "req_advanced_hp": 30,
-      "req_courses": [],
+      "req_courses": [
+        "TDDC73",
+        "TDDD23",
+        "TDDD57",
+        "TSBK03",
+        "TSBK07"
+      ],
       "notes": [
         "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
       ]
@@ -128,7 +168,9 @@
       "profile_name": "Storskalig mjukvaruutveckling",
       "req_profile_hp": 36,
       "req_advanced_hp": 30,
-      "req_courses": [],
+      "req_courses": [
+        "TDDE52"
+      ],
       "notes": [
         "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå"
       ]
@@ -136,7 +178,7 @@
     {
       "profile_name": "System on chip",
       "req_profile_hp": 36,
-      "req_advanced_hp": null,
+      "req_advanced_hp": 30,
       "req_courses": [],
       "notes": [
         "Obligatoriska och valbara kurser i profilen, minst 36 hp ska ingå."
@@ -146,7 +188,16 @@
       "profile_name": "Säkra system",
       "req_profile_hp": 36,
       "req_advanced_hp": 30,
-      "req_courses": [],
+      "req_courses": [
+        "TANA21",
+        "TANA24",
+        "TDDC90",
+        "TDDD89",
+        "TDDE21",
+        "TDDE62",
+        "TDDE63",
+        "TSIT02"
+      ],
       "notes": [
         "Obligatoriska och valbara kurser i profilen, minst 36 hp varav 30 hp på avancerad nivå."
       ]
@@ -173,15 +224,13 @@
               "text": "valbara kurser ur programplanen så att 300 hp uppnås. Andra kurser kan, efter särskilt beslut av programnämnden, inräknas."
             },
             {
-              "text": "kursfordringar om minst 90 hp på avancerad nivå. Där ska ingå:",
-              "subitems": [
-                {
-                  "text": "kurser om minst 30 hp på avancerad nivå inom huvudområdet för masterexamen."
-                },
-                {
-                  "text": "examensarbete på 30 hp på avancerad nivå inom huvudområdet för masterexamen."
-                }
-              ]
+              "text": "kursfordringar om minst 90 hp på avancerad nivå. Där ska ingå:"
+            },
+            {
+              "text": "kurser om minst 30 hp på avancerad nivå inom huvudområdet för masterexamen."
+            },
+            {
+              "text": "examensarbete på 30 hp på avancerad nivå inom huvudområdet för masterexamen."
             },
             {
               "text": "examensarbete på 30 hp på avancerad nivå examinerat på Tekniska högskolan vid Linköpings universitet."
@@ -222,7 +271,8 @@
             }
           ]
         }
-      ]
+      ],
+      "text": "Examenskrav\nFör att uppfylla krav för civilingenjörsexamen i datateknik, 300 hp, skall studenten, med godkänt resultat ha fullgjort:\n- samtliga obligatoriska kurser ur programplanen\n- en masterprofil med tillhörande obligatoriska och valbara kurser\n- valbara kurser ur programplanen så att 300 hp uppnås. Andra kurser kan, efter särskilt beslut av programnämnden, inräknas.\n- kursfordringar om minst 90 hp på avancerad nivå. Där ska ingå:\n- kurser om minst 30 hp på avancerad nivå inom huvudområdet för masterexamen.\n- examensarbete på 30 hp på avancerad nivå inom huvudområdet för masterexamen.\n- examensarbete på 30 hp på avancerad nivå examinerat på Tekniska högskolan vid Linköpings universitet.\n- minst 45 hp sammantaget från kurser på grundnivå (G1, G2) och avancerad nivå (A) i matematik/tillämpning inom matematik. Detta krav uppfylls via obligatoriska kurser på programmet.\nFör studier inom Tekniska högskolans utbytesprogram görs en helhetsbedömning så att motsvarande nivå uppnåtts. Det innebär inga specifika kurskrav, kurserna skall läsas i linje med programmets inriktning.\nKurser som överlappar varandra innehållsmässigt får inte ingå i examen samtidigt. Om kurser delvis överlappar varandra kan del av kurs få räknas in. Kurser lästa utanför programmet kan få räknas som valbar kurs. Beslut i båda dessa fall görs av programnämnden.\nMaximalt kan 30 hp av kurser som inte är klassade som teknik, naturvetenskap eller medicin räknas med i examen.\nSärskilda kurskrav\nMinst en av följande kurser vara avklarad med godkänt resultat:\n- TANA21 Beräkningsmatematik\n- TANA24 Beräkningsmatematik för datateknik"
     }
   ]
 }
