@@ -2,7 +2,7 @@ import { Route, Routes } from "react-router-dom";
 import PlanningTool from "./PlanningTool";
 import Home from "./Home";
 import Layout from "./Layout";
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/react";
 
 export default function App() {
   return (
