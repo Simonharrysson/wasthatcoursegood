@@ -1,13 +1,34 @@
 import type { ProgramCourse } from "../types";
 
-const CSV_HEADER = ["Kod", "Titel", "HP", "Nivå", "Termin", "Period", "Anteckningar"];
-const SUMMARY_HEADER = ["Termin", "Period", "Totala HP"];
+export const COURSE_CSV_HEADER = ["Kod", "Titel", "HP", "Nivå", "Termin", "Period", "Anteckningar"] as const;
+export const SUMMARY_CSV_HEADER = ["Termin", "Period", "Totala HP"] as const;
 
-type ExportMetadata = {
+export type ExportMetadata = {
     programCode?: string | null;
     programLabel?: string | null;
     masterProfile?: string | null;
     filename?: string;
+};
+
+export type MetadataRow = {
+    label: string;
+    value: string;
+};
+
+export type CourseRow = {
+    code: string;
+    title: string;
+    credits: string;
+    level: string;
+    term: string;
+    period: string;
+    notes: string;
+};
+
+export type SummaryRow = {
+    term: string;
+    period: string;
+    credits: number;
 };
 
 function formatValue(value: string | number | null | undefined) {
@@ -19,57 +40,46 @@ function formatValue(value: string | number | null | undefined) {
     return `"${escaped}"`;
 }
 
-function formatRow(values: Array<string | number | null | undefined>) {
+function formatRow(values: ReadonlyArray<string | number | null | undefined>) {
     return values.map((value) => formatValue(value ?? "")).join(",");
 }
 
-function buildMetadataSection({ programCode, programLabel, masterProfile }: ExportMetadata) {
-    const rows: string[][] = [];
+export function getMetadataRows({ programCode, programLabel, masterProfile }: ExportMetadata): MetadataRow[] {
+    const rows: MetadataRow[] = [];
 
     if (programLabel || programCode) {
-        rows.push(["Program", programLabel || programCode || ""]);
+        rows.push({ label: "Program", value: programLabel || programCode || "" });
     }
 
     if (programCode) {
-        rows.push(["Programkod", programCode]);
+        rows.push({ label: "Programkod", value: programCode });
     }
 
     if (masterProfile) {
-        rows.push(["Masterprofil", masterProfile]);
+        rows.push({ label: "Masterprofil", value: masterProfile });
     }
 
-    if (rows.length === 0) {
-        return "";
-    }
-
-    return rows.map((row) => formatRow(row)).join("\r\n");
+    return rows;
 }
 
-function buildCoursesSection(courses: ProgramCourse[]) {
-    const rows = courses.map((course) => {
+export function getCourseRows(courses: ProgramCourse[]): CourseRow[] {
+    return courses.map((course) => {
         const code = course.courseCodeRaw || course.courseCode;
         const title = course.englishName ?? course.swedishName ?? "Okänd titel";
-        return formatRow([
+
+        return {
             code,
             title,
-            course.credits,
-            course.level,
-            course.term,
-            course.period,
-            course.notes,
-        ]);
+            credits: course.credits != null ? String(course.credits) : "",
+            level: course.level ?? "",
+            term: course.term ?? "",
+            period: course.period ?? "",
+            notes: course.notes ?? "",
+        };
     });
-
-    return [formatRow(CSV_HEADER), ...rows].join("\r\n");
 }
 
-type SummaryRow = {
-    term: string;
-    period: string;
-    credits: number;
-};
-
-function buildSummarySection(courses: ProgramCourse[]) {
+export function getSummaryRows(courses: ProgramCourse[]): SummaryRow[] {
     const summaryMap = new Map<string, SummaryRow>();
 
     for (const course of courses) {
@@ -86,20 +96,13 @@ function buildSummarySection(courses: ProgramCourse[]) {
         entry.credits += credits;
     }
 
-    if (summaryMap.size === 0) {
-        return "";
-    }
-
-    const rows = Array.from(summaryMap.values())
+    return Array.from(summaryMap.values())
         .sort((a, b) => {
             if (a.term === b.term) {
                 return a.period.localeCompare(b.period, "sv");
             }
             return a.term.localeCompare(b.term, "sv");
-        })
-        .map((row) => formatRow([row.term, row.period, row.credits]));
-
-    return [formatRow(SUMMARY_HEADER), ...rows].join("\r\n");
+        });
 }
 
 export function exportPlannedCoursesToCsv(
@@ -110,7 +113,27 @@ export function exportPlannedCoursesToCsv(
         return;
     }
 
-    const sections = [buildMetadataSection(metadata), buildCoursesSection(courses), buildSummarySection(courses)]
+    const metadataSection = getMetadataRows(metadata)
+        .map((row) => formatRow([row.label, row.value]))
+        .join("\r\n");
+
+    const courseSection = [
+        formatRow(COURSE_CSV_HEADER),
+        ...getCourseRows(courses).map((row) =>
+            formatRow([row.code, row.title, row.credits, row.level, row.term, row.period, row.notes])
+        ),
+    ]
+        .filter((row) => row.trim().length > 0)
+        .join("\r\n");
+
+    const summaryRows = getSummaryRows(courses).map((row) => formatRow([row.term, row.period, row.credits]));
+    const summarySection = summaryRows.length
+        ? [formatRow(SUMMARY_CSV_HEADER), ...summaryRows]
+              .filter((row) => row.trim().length > 0)
+              .join("\r\n")
+        : "";
+
+    const sections = [metadataSection, courseSection, summarySection]
         .filter((section) => section.trim().length > 0)
         .join("\r\n\r\n");
 

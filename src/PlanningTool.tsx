@@ -6,6 +6,7 @@ import PlannedCoursesPanel from "./planner/components/PlannedCoursesPanel";
 import ProfileSelector from "./planner/components/ProfileSelector";
 import ProgramSelector from "./planner/components/ProgramSelector";
 import RequirementsPanel from "./planner/components/RequirementsPanel";
+import SchedulePreviewPanel from "./planner/components/SchedulePreviewPanel";
 import StickyHeaderToggle from "./planner/components/StickyHeaderToggle";
 import type { ProgramCourse, RequirementProfile } from "./planner/types";
 import { LOCAL_STORAGE_KEYS } from "./planner/types";
@@ -50,6 +51,7 @@ export default function PlanningTool() {
             return [];
         }
     });
+    const [previewCourseCode, setPreviewCourseCode] = useState<string | null>(null);
 
     const previousProgramRef = useRef<string | null>(null);
 
@@ -139,6 +141,15 @@ export default function PlanningTool() {
         return plannedCodes.map((code) => byCode.get(code)).filter(Boolean) as ProgramCourse[];
     }, [courses, plannedCodes]);
 
+    const previewCourse = useMemo(() => {
+        if (!previewCourseCode) {
+            return null;
+        }
+        return plannedCourses.find((course) => course.courseCode === previewCourseCode) ?? null;
+    }, [plannedCourses, previewCourseCode]);
+
+    const showSchedulePreview = Boolean(previewCourse);
+
     const requirementSummaries = useMemo(
         () => summarizeRequirements(requirementProfiles, plannedCourses),
         [requirementProfiles, plannedCourses]
@@ -156,11 +167,47 @@ export default function PlanningTool() {
         .join(" ")
         .trim();
 
+    useEffect(() => {
+        if (plannedCourses.length === 0) {
+            if (previewCourseCode !== null) {
+                setPreviewCourseCode(null);
+            }
+            return;
+        }
+
+        const hasPreview = plannedCourses.some((course) => course.courseCode === previewCourseCode);
+        if (!hasPreview) {
+            const fallback = plannedCourses[plannedCourses.length - 1];
+            setPreviewCourseCode(fallback?.courseCode ?? null);
+        }
+    }, [plannedCourses, previewCourseCode]);
+
     function togglePlannedCourse(course: ProgramCourse) {
         const code = course.courseCode;
-        setPlannedCodes((prev) =>
-            prev.includes(code) ? prev.filter((existing) => existing !== code) : [...prev, code]
-        );
+        setPlannedCodes((prev) => {
+            if (prev.includes(code)) {
+                const next = prev.filter((existing) => existing !== code);
+                if (previewCourseCode === code) {
+                    const fallback = next[next.length - 1] ?? null;
+                    setPreviewCourseCode(fallback);
+                }
+                return next;
+            }
+
+            setPreviewCourseCode(code);
+            return [...prev, code];
+        });
+    }
+
+    function removePlannedCourse(code: string) {
+        setPlannedCodes((prev) => {
+            const next = prev.filter((existing) => existing !== code);
+            if (previewCourseCode === code) {
+                const fallback = next[next.length - 1] ?? null;
+                setPreviewCourseCode(fallback);
+            }
+            return next;
+        });
     }
 
     return (
@@ -225,9 +272,7 @@ export default function PlanningTool() {
                                         programCode={programCode}
                                         programLabel={programLabel}
                                         masterProfile={profileName}
-                                        onRemove={(code) =>
-                                            setPlannedCodes((prev) => prev.filter((existing) => existing !== code))
-                                        }
+                                        onRemove={removePlannedCourse}
                                     />
                                 </div>
                             </div>
@@ -254,42 +299,66 @@ export default function PlanningTool() {
                                     Inga kurser hittades.
                                 </div>
                             ) : (
-                                <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
-                                    {courses.map((course) => {
-                                        const code = course.courseCode;
-                                        const displayCode = course.courseCodeRaw || course.courseCode;
-                                        const title = course.englishName ?? course.swedishName ?? "Okänd titel";
-                                        const selected = plannedCodes.includes(code);
-                                        return (
-                                            <button
-                                                key={course.id}
-                                                onClick={() => togglePlannedCourse(course)}
-                                                className={[
-                                                    "group rounded-lg border p-4 text-left shadow-sm transition hover:shadow-md",
-                                                    selected
-                                                        ? "border-blue-600 bg-blue-50"
-                                                        : "border-slate-200 bg-white",
-                                                ].join(" ")}
-                                            >
-                                                <div className="flex items-baseline justify-between">
-                                                    <span className="font-mono text-sm text-slate-500">{displayCode}</span>
-                                                    <span className="text-xs text-slate-400 group-hover:text-slate-500">
-                                                        {selected ? "Tillagd" : "Klicka för att lägga till"}
-                                                    </span>
-                                                </div>
-                                                <h4 className="mt-1 font-semibold">
-                                                    {title}
-                                                </h4>
-                                                <div className="mt-2 text-[11px] text-slate-500">
-                                                    <span className="mr-2">Hp: {course.credits ?? "?"}</span>
-                                                    <span className="mr-2">
-                                                        Avancerad: {course.level ? course.level.toUpperCase() : "?"}
-                                                    </span>
-                                                    {course.notes ? <span>{course.notes}</span> : null}
-                                                </div>
-                                            </button>
-                                        );
-                                    })}
+                                <div
+                                    className={[
+                                        "flex flex-col gap-4",
+                                        showSchedulePreview ? "lg:flex-row" : "",
+                                    ]
+                                        .join(" ")
+                                        .trim()}
+                                >
+                                    <div className={showSchedulePreview ? "lg:flex-[4] min-w-0" : "min-w-0"}>
+                                        <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
+                                            {courses.map((course) => {
+                                                const code = course.courseCode;
+                                                const displayCode = course.courseCodeRaw || course.courseCode;
+                                                const title =
+                                                    course.englishName ?? course.swedishName ?? "Okänd titel";
+                                                const selected = plannedCodes.includes(code);
+                                                return (
+                                                    <button
+                                                        key={course.id}
+                                                        onClick={() => togglePlannedCourse(course)}
+                                                        className={[
+                                                            "group rounded-lg border p-4 text-left shadow-sm transition hover:shadow-md",
+                                                            selected
+                                                                ? "border-blue-600 bg-blue-50"
+                                                                : "border-slate-200 bg-white",
+                                                        ].join(" ")}
+                                                    >
+                                                        <div className="flex items-baseline justify-between">
+                                                            <span className="font-mono text-sm text-slate-500">
+                                                                {displayCode}
+                                                            </span>
+                                                            <span className="text-xs text-slate-400 group-hover:text-slate-500">
+                                                                {selected
+                                                                    ? "Tillagd"
+                                                                    : "Klicka för att lägga till"}
+                                                            </span>
+                                                        </div>
+                                                        <h4 className="mt-1 font-semibold">{title}</h4>
+                                                        <div className="mt-2 text-[11px] text-slate-500">
+                                                            <span className="mr-2">Hp: {course.credits ?? "?"}</span>
+                                                            <span className="mr-2">
+                                                                Avancerad: {course.level ? course.level.toUpperCase() : "?"}
+                                                            </span>
+                                                            {course.notes ? <span>{course.notes}</span> : null}
+                                                        </div>
+                                                    </button>
+                                                );
+                                            })}
+                                        </div>
+                                    </div>
+                                    {showSchedulePreview ? (
+                                        <div className="min-w-0 lg:flex-[1] lg:min-w-[12rem]">
+                                            <SchedulePreviewPanel
+                                                course={previewCourse}
+                                                programCode={programCode}
+                                                programLabel={programLabel}
+                                                masterProfile={profileName}
+                                            />
+                                        </div>
+                                    ) : null}
                                 </div>
                             )}
                         </section>
