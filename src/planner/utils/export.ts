@@ -1,5 +1,8 @@
 import type { ProgramCourse } from "../types";
 
+const TERM_YEAR_OFFSET = 3;
+const TERM_PATTERN = /\b(HT|VT)\s*(\d{2,4})\b/i;
+
 export const COURSE_CSV_HEADER = ["Kod", "Titel", "HP", "Nivå", "Termin", "Period", "Anteckningar"] as const;
 export const SUMMARY_CSV_HEADER = ["Termin", "Period", "Totala HP"] as const;
 
@@ -30,6 +33,45 @@ export type SummaryRow = {
     period: string;
     credits: number;
 };
+
+export type NormalizedCourseTerm = {
+    season: "HT" | "VT";
+    year: number;
+    originalYear: number;
+    formatted: string;
+};
+
+function parseYear(raw: string) {
+    if (raw.length === 2) {
+        return 2000 + Number.parseInt(raw, 10);
+    }
+    return Number.parseInt(raw, 10);
+}
+
+export function normalizeCourseTerm(term: string | null | undefined): NormalizedCourseTerm | null {
+    if (!term) {
+        return null;
+    }
+
+    const match = term.match(TERM_PATTERN);
+    if (!match) {
+        return null;
+    }
+
+    const season = match[1].toUpperCase() as "HT" | "VT";
+    const originalYear = parseYear(match[2]);
+    if (Number.isNaN(originalYear)) {
+        return null;
+    }
+
+    const normalizedYear = originalYear - TERM_YEAR_OFFSET;
+    return {
+        season,
+        year: normalizedYear,
+        originalYear,
+        formatted: `${season}${normalizedYear}`,
+    };
+}
 
 function formatValue(value: string | number | null | undefined) {
     if (value == null) {
@@ -66,13 +108,15 @@ export function getCourseRows(courses: ProgramCourse[]): CourseRow[] {
     return courses.map((course) => {
         const code = course.courseCodeRaw || course.courseCode;
         const title = course.englishName ?? course.swedishName ?? "Okänd titel";
+        const normalizedTerm = normalizeCourseTerm(course.term);
+        const term = normalizedTerm?.formatted ?? course.term ?? "";
 
         return {
             code,
             title,
             credits: course.credits != null ? String(course.credits) : "",
             level: course.level ?? "",
-            term: course.term ?? "",
+            term,
             period: course.period ?? "",
             notes: course.notes ?? "",
         };
@@ -83,7 +127,8 @@ export function getSummaryRows(courses: ProgramCourse[]): SummaryRow[] {
     const summaryMap = new Map<string, SummaryRow>();
 
     for (const course of courses) {
-        const term = course.term || "Okänd termin";
+        const normalizedTerm = normalizeCourseTerm(course.term);
+        const term = normalizedTerm?.formatted || course.term || "Okänd termin";
         const period = course.period || "Okänd period";
         const key = `${term}__${period}`;
         const credits = typeof course.credits === "number" ? course.credits : 0;
