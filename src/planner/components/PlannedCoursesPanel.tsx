@@ -4,9 +4,24 @@ import { exportPlannedCoursesToCsv } from "../utils/export";
 type PlannedCoursesPanelProps = {
     courses: ProgramCourse[];
     onRemove: (code: string) => void;
+    programCode?: string | null;
+    programLabel?: string | null;
+    masterProfile?: string | null;
 };
 
-export function PlannedCoursesPanel({ courses, onRemove }: PlannedCoursesPanelProps) {
+export function PlannedCoursesPanel({
+    courses,
+    onRemove,
+    programCode,
+    programLabel,
+    masterProfile,
+}: PlannedCoursesPanelProps) {
+    const metadata = {
+        programCode: programCode || undefined,
+        programLabel: programLabel || undefined,
+        masterProfile: masterProfile || undefined,
+    };
+
     return (
         <section>
             <div className="flex items-center justify-between gap-2">
@@ -14,7 +29,12 @@ export function PlannedCoursesPanel({ courses, onRemove }: PlannedCoursesPanelPr
                 <button
                     type="button"
                     className="inline-flex items-center justify-center rounded-md bg-slate-800 px-3 py-1.5 text-xs font-semibold text-white shadow-sm transition hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-1 focus:ring-offset-white disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-500"
-                    onClick={() => exportPlannedCoursesToCsv(courses)}
+                    onClick={() =>
+                        exportPlannedCoursesToCsv(courses, {
+                            filename: "planerade-kurser.csv",
+                            ...metadata,
+                        })
+                    }
                     disabled={courses.length === 0}
                     aria-label="Exportera planerade kurser till CSV"
                 >

@@ -222,6 +222,9 @@ export default function PlanningTool() {
 
                                     <PlannedCoursesPanel
                                         courses={plannedCourses}
+                                        programCode={programCode}
+                                        programLabel={programLabel}
+                                        masterProfile={profileName}
                                         onRemove={(code) =>
                                             setPlannedCodes((prev) => prev.filter((existing) => existing !== code))
                                         }
