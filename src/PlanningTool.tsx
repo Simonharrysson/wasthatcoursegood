@@ -50,7 +50,6 @@ export default function PlanningTool() {
             return [];
         }
     });
-
     const previousProgramRef = useRef<string | null>(null);
 
     const {
@@ -158,9 +157,14 @@ export default function PlanningTool() {
 
     function togglePlannedCourse(course: ProgramCourse) {
         const code = course.courseCode;
-        setPlannedCodes((prev) =>
-            prev.includes(code) ? prev.filter((existing) => existing !== code) : [...prev, code]
-        );
+        setPlannedCodes((prev) => {
+            if (prev.includes(code)) {
+                const next = prev.filter((existing) => existing !== code);
+                return next;
+            }
+
+            return [...prev, code];
+        });
     }
 
     return (
@@ -222,9 +226,9 @@ export default function PlanningTool() {
 
                                     <PlannedCoursesPanel
                                         courses={plannedCourses}
-                                        onRemove={(code) =>
-                                            setPlannedCodes((prev) => prev.filter((existing) => existing !== code))
-                                        }
+                                        programCode={programCode}
+                                        programLabel={programLabel}
+                                        masterProfile={profileName}
                                     />
                                 </div>
                             </div>
@@ -274,9 +278,7 @@ export default function PlanningTool() {
                                                         {selected ? "Tillagd" : "Klicka för att lägga till"}
                                                     </span>
                                                 </div>
-                                                <h4 className="mt-1 font-semibold">
-                                                    {title}
-                                                </h4>
+                                                <h4 className="mt-1 font-semibold">{title}</h4>
                                                 <div className="mt-2 text-[11px] text-slate-500">
                                                     <span className="mr-2">Hp: {course.credits ?? "?"}</span>
                                                     <span className="mr-2">
