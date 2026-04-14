@@ -1,16 +1,21 @@
 import type { RequirementSummary } from "../types";
 
+function formatHp(value: number) {
+    const rounded = Math.round(value * 10) / 10;
+    return Number.isInteger(rounded) ? `${rounded}` : rounded.toFixed(1).replace(/\.0$/, "");
+}
+
 function renderHpProgress(label: string, current: number, target: number, met: boolean) {
     if (!target || target <= 0) return null;
-    const percent = Math.min(100, Math.round((current / target) * 100));
-    const clampedCurrent = Math.min(current, target);
-    const remaining = Math.max(target - clampedCurrent, 0);
+    const safeCurrent = Number.isFinite(current) ? current : 0;
+    const percent = Math.min(100, Math.round((safeCurrent / target) * 100));
+    const remaining = Math.max(target - safeCurrent, 0);
     return (
         <div className="space-y-1">
             <div className="flex items-center justify-between text-xs text-slate-600">
                 <span>{label}</span>
                 <span>
-                    {clampedCurrent}/{target} hp
+                    {formatHp(safeCurrent)}/{formatHp(target)} hp
                 </span>
             </div>
             <div className="h-2 rounded bg-slate-100">
@@ -20,7 +25,9 @@ function renderHpProgress(label: string, current: number, target: number, met: b
                     aria-hidden
                 />
             </div>
-            <p className="text-[11px] text-slate-500">{met ? "Krav uppfyllt" : `${remaining} hp kvar`}</p>
+            <p className="text-[11px] text-slate-500">
+                {met ? "Krav uppfyllt" : `${formatHp(remaining)} hp kvar`}
+            </p>
         </div>
     );
 }
